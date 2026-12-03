@@ -73,13 +73,21 @@
     "Juvinal",
     "Juma",
     "Jónatas",
-    "Judá"
+    "Judá",
+    "Janete",
+    "Jasmim",
+    "Jemusse",
+    "Joaquina",
+    "Juca",
+    "Julião"
   ],
   "País": [
     "Jamaica",
     "Japão",
     "Jibuti",
-    "Jordânia"
+    "Jordânia",
+    "Jérsia",
+    "Jugoslávia"
   ],
   "Cidade": [
     "Jaca",
@@ -109,18 +117,19 @@
     "Jundiaí",
     "Jangamo",
     "Jericó",
-    "Jope"
+    "Jope",
+    "Jedá",
+    "Jinja",
+    "João Belo"
   ],
   "Cor": [
     "Jacarandá",
     "Jade",
     "Jade escuro",
-    "Jalapa",
     "Jambo",
     "Jambo-rosa",
     "Jasmim",
     "Jeans",
-    "Juba",
     "Junípero"
   ],
   "Animal": [
@@ -133,7 +142,6 @@
     "Jaguar",
     "Jaguatirica",
     "Jandaia",
-    "Jangada",
     "Jararaca",
     "Javali",
     "Jerboa",
@@ -141,7 +149,9 @@
     "João-de-barro",
     "Jumenta",
     "Jumento",
-    "Jibóia"
+    "Jibóia",
+    "Jacana",
+    "Javali-africano"
   ],
   "Alimento": [
     "Jabuticaba",
@@ -158,7 +168,10 @@
     "Jerimum",
     "Jiló",
     "Jinjinha",
-    "Jujuba"
+    "Jujuba",
+    "Jambos",
+    "Jantar",
+    "Jindungo"
   ],
   "Objeto": [
     "Jacto",
@@ -182,7 +195,9 @@
     "Juba de leão",
     "Junta",
     "Jarro",
-    "Joelheira"
+    "Joelheira",
+    "Jarra de água",
+    "Jipe"
   ],
   "Profissão": [
     "Jardineiro",
@@ -200,7 +215,9 @@
     "Jangadeiro",
     "Jornalista desportivo",
     "Juiz de paz",
-    "Jardineira"
+    "Jardineira",
+    "Jogadora",
+    "Judoca"
   ],
   "Carro": [
     "JAC Motors",
@@ -263,7 +280,25 @@
     "Jéssica Pitbull",
     "Jay Oliver",
     "Janice Perla",
-    "Julvânia Nair"
+    "Julvânia Nair",
+    "Jack Harlow",
+    "Jaden Smith",
+    "Janet Jackson",
+    "Jão",
+    "Jason Derulo",
+    "J. Cole",
+    "Jessica Simpson",
+    "Jhené Aiko",
+    "João Gomes",
+    "Joelma",
+    "Jorge Drexler",
+    "Jorge e Mateus",
+    "Jorge Palma",
+    "Jota Pê",
+    "Jota Quest",
+    "Jovanotti",
+    "Juan Luis Guerra",
+    "Juelz Santana"
   ],
   "Marca": [
     "J&B",
@@ -278,7 +313,10 @@
     "Jordan",
     "JPMorgan",
     "Jumia",
-    "JVC"
+    "JVC",
+    "JCB",
+    "Johnson's",
+    "Jumbo"
   ],
   "Filme": [
     "Jango",
@@ -290,7 +328,15 @@
     "Jumanji",
     "Juno",
     "Jurassic Park",
-    "Justice League"
+    "Justice League",
+    "Jack Reacher",
+    "James Bond",
+    "Jogador Número Um",
+    "Jogo da Imitação",
+    "Jogos Mortais",
+    "Jogos Vorazes",
+    "Jungle Book",
+    "Jurassic World"
   ],
   "Ator": [
     "Jack Nicholson",
@@ -321,7 +367,69 @@
     "Juliette Binoche",
     "Jet Li",
     "Joaquim de Almeida",
-    "John Boyega"
+    "John Boyega",
+    "Jada Pinkett Smith",
+    "Jake Gyllenhaal",
+    "James Cagney",
+    "James Cromwell",
+    "James McAvoy",
+    "James Stewart",
+    "Jamie Dornan",
+    "Jamie Lee Curtis",
+    "Jane Fonda",
+    "Janet Leigh",
+    "Jason Alexander",
+    "Jason Bateman",
+    "Jason Biggs",
+    "Jason Segel",
+    "Jason Sudeikis",
+    "Jay Baruchel",
+    "Jeff Bridges",
+    "Jeff Goldblum",
+    "Jenna Fischer",
+    "Jenna Ortega",
+    "Jennifer Connelly",
+    "Jennifer Garner",
+    "Jennifer Hudson",
+    "Jeremy Renner",
+    "Jerry Seinfeld",
+    "Jessica Biel",
+    "Jessica Chastain",
+    "Jessica Lange",
+    "Jim Iyke",
+    "Jim Parsons",
+    "Joan Collins",
+    "Joan Crawford",
+    "Joan Cusack",
+    "João Perry",
+    "Joel Edgerton",
+    "Joey Lawrence",
+    "John Cena",
+    "John Cusack",
+    "John Dumelo",
+    "John Goodman",
+    "John Krasinski",
+    "John Leguizamo",
+    "John Lithgow",
+    "John Malkovich",
+    "Johnny Galecki",
+    "Jonah Hill",
+    "Jonathan Pryce",
+    "Jonathan Rhys Meyers",
+    "Jon Bernthal",
+    "Jon Hamm",
+    "Joseph Gordon-Levitt",
+    "José Raposo",
+    "Josh Brolin",
+    "Josh Hartnett",
+    "Josh Hutcherson",
+    "Josh Radnor",
+    "Juan Diego Botto",
+    "Judi Dench",
+    "Julianna Margulies",
+    "Julie Andrews",
+    "Justin Long",
+    "Justin Timberlake"
   ],
   "Novela": [
     "Janela da Alma",
@@ -335,7 +443,9 @@
     "Julieta",
     "Juras de Amor",
     "Juventude",
-    "Jezabel"
+    "Jezabel",
+    "Jardins Proibidos",
+    "José do Egito"
   ],
   "Personagem": [
     "Jack Sparrow",
@@ -363,7 +473,14 @@
     "Josué",
     "Jezabel",
     "Jeremias",
-    "João Baptista"
+    "João Baptista",
+    "Jake",
+    "Jar Jar Binks",
+    "Jason Voorhees",
+    "Jessie",
+    "Jimmy Neutron",
+    "Jiraiya",
+    "Jorge o Curioso"
   ],
   "Capital": [
     "Jacarta",
@@ -406,8 +523,6 @@
     "Jibão",
     "Jiboia shirt",
     "Joelheira",
-    "Jola",
-    "Juba",
     "Jumper",
     "Jupon",
     "Jardineiras"
@@ -429,13 +544,11 @@
     "Jangará",
     "Jarana",
     "Jarana huasteca",
-    "Jarra",
     "Jawbone",
     "Jegog",
     "Jembe",
     "Jew's harp",
     "Jinghu",
-    "Jingle bells",
-    "Jóia"
+    "Jingle bells"
   ]
 }

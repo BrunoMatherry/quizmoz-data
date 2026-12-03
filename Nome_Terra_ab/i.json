@@ -51,7 +51,15 @@
     "Ivo",
     "Ivone",
     "Ivonete",
-    "Izabel"
+    "Izabel",
+    "Ibraimo",
+    "Idálio",
+    "Ingrid",
+    "Irina",
+    "Issufo",
+    "Iúri",
+    "Ivânia",
+    "Ivete"
   ],
   "País": [
     "Iémen",
@@ -70,7 +78,12 @@
     "Ilhas Maurícias",
     "Irlanda do Norte",
     "Ilhas Cook",
-    "Ilhas Fiji"
+    "Ilhas Fiji",
+    "Ilha de Man",
+    "Ilhas Caimão",
+    "Ilhas Fárroe",
+    "Ilhas Malvinas",
+    "Ilhas Virgens"
   ],
   "Cidade": [
     "Ibadan",
@@ -96,13 +109,14 @@
     "Inharrime",
     "Inhassoro",
     "Inhassunge",
-    "Istambul"
+    "Istambul",
+    "Ibadã",
+    "Infulene",
+    "Ismaília"
   ],
   "Cor": [
     "Ibérico",
     "Ice Blue",
-    "Igreja",
-    "Imortal",
     "Inca Gold",
     "Indian Red",
     "Indigo",
@@ -111,7 +125,6 @@
     "Iris",
     "Isabel",
     "Isabelino",
-    "Ivone",
     "Ivory"
   ],
   "Animal": [
@@ -129,7 +142,10 @@
     "Irupi",
     "Imbabala",
     "Inhacoso",
-    "Inhala"
+    "Inhala",
+    "Ibis-sagrado",
+    "Iguana-verde",
+    "Inseto-pau"
   ],
   "Alimento": [
     "Iced tea",
@@ -142,7 +158,8 @@
     "Iscas",
     "Iscas de bacalhau",
     "Iscas de fígado",
-    "Italian sausage"
+    "Italian sausage",
+    "Iogurte natural"
   ],
   "Objeto": [
     "Íman",
@@ -160,7 +177,9 @@
     "iPad",
     "iPod",
     "Isqueiro",
-    "Ioiô"
+    "Ioiô",
+    "Ímã",
+    "Insecticida"
   ],
   "Profissão": [
     "Iconógrafo",
@@ -180,7 +199,10 @@
     "Iluminador",
     "Inseminador",
     "Instalador",
-    "Investidor"
+    "Investidor",
+    "Imã",
+    "Imigrante",
+    "Impressor"
   ],
   "Carro": [
     "i10",
@@ -198,11 +220,13 @@
     "Isuzu",
     "Iveco",
     "IX35",
-    "Ipsum"
+    "Ipsum",
+    "Innova",
+    "Insignia",
+    "Isuzu D-Max"
   ],
   "Cantor": [
     "Ice Cube",
-    "Idris Elba",
     "Iggy Azalea",
     "Iggy Pop",
     "Il Divo",
@@ -222,7 +246,15 @@
     "Ilú",
     "Irene Pedro",
     "Ideias Malucas",
-    "Instinto Primário"
+    "Instinto Primário",
+    "Ice-T",
+    "India Arie",
+    "Isaac Hayes",
+    "Ismael Serrano",
+    "Ivan Lins",
+    "Iyanya",
+    "Iza",
+    "Izzy Bizu"
   ],
   "Marca": [
     "IBM",
@@ -254,7 +286,11 @@
     "Intocáveis",
     "Invictus",
     "Iron Man",
-    "It: A Coisa"
+    "It: A Coisa",
+    "Incríveis",
+    "Independence Day",
+    "Insidious",
+    "Irmão Urso"
   ],
   "Ator": [
     "Ian McKellen",
@@ -267,7 +303,14 @@
     "Isabella Rossellini",
     "Isabelle Huppert",
     "Issa Rae",
-    "Ice Cube"
+    "Ice Cube",
+    "Ian Holm",
+    "Ian McShane",
+    "Ini Edo",
+    "Irrfan Khan",
+    "Isabella Scorupco",
+    "Isaiah Washington",
+    "Isis Valverde"
   ],
   "Novela": [
     "I Love Paraisópolis",
@@ -293,7 +336,10 @@
     "Ivy",
     "Isaac",
     "Isaías",
-    "Ismael"
+    "Ismael",
+    "Ice King",
+    "Inspector Gadget",
+    "Irmão Urso"
   ],
   "Capital": [
     "Ierevan",
@@ -322,27 +368,22 @@
   ],
   "Roupa": [
     "Impermeável",
-    "Indumentária",
-    "Ioiô",
     "Iorgue",
     "Iro",
-    "Isolante térmico",
-    "Item de couro",
     "Izaar"
   ],
   "Parte do Corpo": [
     "Ílio",
     "Incisivo",
-    "Incógnita",
     "Intercostal",
     "Intestino",
     "Intestino delgado",
     "Intestino grosso",
     "Íris",
-    "Irmão gémeo",
     "Ísquio",
     "Istmo",
-    "Indicador"
+    "Indicador",
+    "Intestinos"
   ],
   "Instrumento": [
     "Ibo",

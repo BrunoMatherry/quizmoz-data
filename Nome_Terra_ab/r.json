@@ -59,7 +59,16 @@
     "Russuel",
     "Rute",
     "Rabia",
-    "Rhulani"
+    "Rhulani",
+    "Rachel",
+    "Rajabo",
+    "Ramadane",
+    "Rashid",
+    "Roberta",
+    "Roland",
+    "Rosária",
+    "Rosemary",
+    "Rosita"
   ],
   "País": [
     "Reino Unido",
@@ -72,7 +81,9 @@
     "Ruanda",
     "Rússia",
     "RDC",
-    "Rwanda"
+    "Rwanda",
+    "Reunião",
+    "Rodésia"
   ],
   "Cidade": [
     "Rabat",
@@ -100,7 +111,12 @@
     "Rostov",
     "Roterdão",
     "Ressano Garcia",
-    "Ribáuè"
+    "Ribáuè",
+    "Rapale",
+    "Richards Bay",
+    "Roodepoort",
+    "Rundu",
+    "Rustenburg"
   ],
   "Cor": [
     "Ribeira",
@@ -115,7 +131,11 @@
     "Rubro",
     "Ruivo",
     "Rútilo",
-    "Rosa-claro"
+    "Rosa-claro",
+    "Rosa-bebé",
+    "Rosa-pálido",
+    "Rosa-salmão",
+    "Roxo-claro"
   ],
   "Animal": [
     "Rã",
@@ -129,7 +149,15 @@
     "Rinoceronte",
     "Robalo",
     "Rouxinol",
-    "Raia"
+    "Raia",
+    "Raia-manta",
+    "Raposa-do-deserto",
+    "Rato-de-água",
+    "Rato-toupeira",
+    "Rã-touro",
+    "Rinoceronte-branco",
+    "Rinoceronte-negro",
+    "Rola"
   ],
   "Alimento": [
     "Rabada",
@@ -148,7 +176,17 @@
     "Rúcula",
     "Rebuçado",
     "Refresco",
-    "Repolho"
+    "Repolho",
+    "Raiz de mandioca",
+    "Rebuçados",
+    "Refeição",
+    "Refrigerante",
+    "Rissóis",
+    "Robalo grelhado",
+    "Rojões",
+    "Rosbife",
+    "Rosquilhas",
+    "Rum"
   ],
   "Objeto": [
     "Rádio",
@@ -166,7 +204,25 @@
     "Rolo",
     "Roteador",
     "Ralador",
-    "Rastelo"
+    "Rastelo",
+    "Radiografia",
+    "Rádio portátil",
+    "Rádio-relógio",
+    "Rampa",
+    "Raquete",
+    "Rato",
+    "Rede de pesca",
+    "Rede mosquiteira",
+    "Régua de cálculo",
+    "Relógio de pulso",
+    "Repelente",
+    "Retrato",
+    "Retrete",
+    "Rolha",
+    "Rolo da massa",
+    "Rosário",
+    "Rotulador",
+    "Roupeiro"
   ],
   "Profissão": [
     "Radialista",
@@ -186,7 +242,11 @@
     "Redactor",
     "Rendeira",
     "Revisor",
-    "Romancista"
+    "Romancista",
+    "Reciclador",
+    "Reformado",
+    "Reparador",
+    "Representante"
   ],
   "Carro": [
     "R8",
@@ -203,13 +263,13 @@
     "Roadster",
     "Rogue",
     "Rolls Royce",
-    "Rolls-Royce",
     "Rondo",
     "Rover",
     "Ractis",
     "Raum",
     "Runx",
-    "Rush"
+    "Rush",
+    "Range Rover Sport"
   ],
   "Cantor": [
     "Racionais MC's",
@@ -243,7 +303,28 @@
     "Ruger",
     "Rei Bravo",
     "Rosa Macoo",
-    "Ready Neutro"
+    "Ready Neutro",
+    "Raça Negra",
+    "Racionais",
+    "Rael",
+    "Rae Sremmurd",
+    "Rage Against the Machine",
+    "Rauw Alejandro",
+    "Rick Ross",
+    "Ricky Martin",
+    "Rincon Sapiência",
+    "Rita Ora",
+    "Ritchie",
+    "R. Kelly",
+    "Robbie Williams",
+    "Roddy Ricch",
+    "Rosalía",
+    "Rotimi",
+    "Roupa Nova",
+    "Rudimental",
+    "Rufus Thomas",
+    "Run-D.M.C.",
+    "Ruth Brown"
   ],
   "Marca": [
     "Radox",
@@ -264,7 +345,10 @@
     "Rover",
     "Ryanair",
     "Realme",
-    "Royco"
+    "Royco",
+    "Rama",
+    "Redmi",
+    "Robbialac"
   ],
   "Filme": [
     "Rain Man",
@@ -281,7 +365,17 @@
     "Rocky",
     "Roma",
     "Romeo + Juliet",
-    "Ratatui"
+    "Ratatui",
+    "Rango",
+    "Rápidos e Perigosos",
+    "Raya e o Último Dragão",
+    "Ready Player One",
+    "Rei Artur",
+    "Reino Animal",
+    "Robin Hood",
+    "RoboCop",
+    "Rocketman",
+    "Rush"
   ],
   "Ator": [
     "Rachel McAdams",
@@ -293,7 +387,6 @@
     "Richard Gere",
     "Robert De Niro",
     "Robert Downey Jr",
-    "Robert Downey Jr.",
     "Robert Pattinson",
     "Robin Williams",
     "Russell Crowe",
@@ -302,7 +395,45 @@
     "Reynaldo Gianecchini",
     "Rodrigo Santoro",
     "Rowan Atkinson",
-    "Ruy de Carvalho"
+    "Ruy de Carvalho",
+    "Rachel Bilson",
+    "Rachel Weisz",
+    "Rafael Cardoso",
+    "Rajkummar Rao",
+    "Ralph Fiennes",
+    "Ramsey Nouah",
+    "Ranbir Kapoor",
+    "Randy Quaid",
+    "Raquel Welch",
+    "Raul Gazolla",
+    "Rebecca Ferguson",
+    "Rebel Wilson",
+    "Reginaldo Faria",
+    "Renato Aragão",
+    "Richard Burton",
+    "Richard Harris",
+    "Richard Madden",
+    "Richard Mofe-Damijo",
+    "Ricky Gervais",
+    "Rita Blanco",
+    "Rita Dominic",
+    "Robert Duvall",
+    "Robert Redford",
+    "Robert Wagner",
+    "Rob Lowe",
+    "Rob Schneider",
+    "Rock Hudson",
+    "Rodrigo Lombardi",
+    "Rogério Samora",
+    "Roger Moore",
+    "Ron Perlman",
+    "Rooney Mara",
+    "Rosamund Pike",
+    "Rose Byrne",
+    "Rui Mendes",
+    "Rutger Hauer",
+    "Ruth Negga",
+    "Ryan Phillippe"
   ],
   "Novela": [
     "Rainha da Sucata",
@@ -315,7 +446,9 @@
     "Roque Santeiro",
     "Rei Davi",
     "Rosalinda",
-    "Rubi"
+    "Rubi",
+    "Remédio Santo",
+    "Rosa Fogo"
   ],
   "Personagem": [
     "Raiden",
@@ -341,7 +474,21 @@
     "Rainha de Sabá",
     "Rute",
     "Rebeca",
-    "Raquel"
+    "Raquel",
+    "Rainha de Copas",
+    "Rainha Má",
+    "Rainha Vermelha",
+    "Ratatouille",
+    "Raven",
+    "Rei Leão",
+    "Rex",
+    "Rick",
+    "Rick Sanchez",
+    "Rocket",
+    "Rodolfo",
+    "Roger Rabbit",
+    "Ron Weasley",
+    "Rudolph"
   ],
   "Capital": [
     "Rabat",
@@ -371,7 +518,8 @@
     "Rolling in the Deep",
     "Romaria",
     "Roxanne",
-    "Runaway"
+    "Runaway",
+    "Rockabye"
   ],
   "Roupa": [
     "Raglan",
@@ -383,7 +531,10 @@
     "Robe",
     "Roupa",
     "Roupa interior",
-    "Roupão"
+    "Roupão",
+    "Rasteiras",
+    "Roupa de banho",
+    "Roupa de cama"
   ],
   "Parte do Corpo": [
     "Rádio",
@@ -393,7 +544,9 @@
     "Reto",
     "Rim",
     "Rosto",
-    "Rótula"
+    "Rótula",
+    "Região lombar",
+    "Rins"
   ],
   "Instrumento": [
     "Rabeca",
@@ -405,6 +558,7 @@
     "Requinto",
     "Rondador",
     "Rote",
-    "Ruan"
+    "Ruan",
+    "Realejo"
   ]
 }

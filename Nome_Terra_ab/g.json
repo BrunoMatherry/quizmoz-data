@@ -50,7 +50,10 @@
     "Gungunhana",
     "Gustavo",
     "Gideão",
-    "Gamaliel"
+    "Gamaliel",
+    "Gelson",
+    "Gil",
+    "Gizela"
   ],
   "País": [
     "Gabão",
@@ -66,7 +69,13 @@
     "Guiné Equatorial",
     "Guiné-Bissau",
     "Gales",
-    "Guiné-Conacri"
+    "Guiné-Conacri",
+    "Gibraltar",
+    "Groenlândia",
+    "Gronelândia",
+    "Guadalupe",
+    "Guam",
+    "Guernsey"
   ],
   "Cidade": [
     "Gaborone",
@@ -93,7 +102,17 @@
     "Gqeberha",
     "Guijá",
     "Gomorra",
-    "Gibeão"
+    "Gibeão",
+    "Gabès",
+    "Garoua",
+    "George",
+    "Germiston",
+    "Gilé",
+    "Goma",
+    "Gondar",
+    "Gondomar",
+    "Govuro",
+    "Guro"
   ],
   "Cor": [
     "Garrafa",
@@ -103,12 +122,10 @@
     "Ginja",
     "Girassol",
     "Goiaba",
-    "Grafeno",
     "Grafite",
     "Grená",
     "Gris",
-    "Grisalho",
-    "Guardsman"
+    "Grisalho"
   ],
   "Animal": [
     "Gafanhoto",
@@ -127,14 +144,27 @@
     "Gnu",
     "Golfinho",
     "Gorila",
-    "Grão-de-bico",
     "Grilo",
     "Grou",
     "Guepardo",
     "Galinha-d'angola",
     "Galinha-do-mato",
     "Garoupa",
-    "Gatinho"
+    "Gatinho",
+    "Gaio",
+    "Gaivota-prateada",
+    "Galo-da-serra",
+    "Gansa",
+    "Garça-real",
+    "Gavião-real",
+    "Gazela-de-thomson",
+    "Gecko",
+    "Gineta",
+    "Gnu-azul",
+    "Gongolo",
+    "Gorila-das-montanhas",
+    "Gralha",
+    "Guarda-rios"
   ],
   "Alimento": [
     "Galinha",
@@ -156,7 +186,20 @@
     "Guaraná",
     "Gyoza",
     "Garoupa",
-    "Guisado"
+    "Guisado",
+    "Galão",
+    "Gambas",
+    "Garoupa grelhada",
+    "Gasosa",
+    "Gelado de baunilha",
+    "Gelado de morango",
+    "Gema",
+    "Gindungo",
+    "Ginja",
+    "Goiabada",
+    "Gomas",
+    "Gordura",
+    "Grelos"
   ],
   "Objeto": [
     "Gaiola",
@@ -181,7 +224,13 @@
     "Geleira",
     "Guardanapo",
     "Guarda-roupa",
-    "Guitarra"
+    "Guitarra",
+    "Gargalo",
+    "Garrafa térmica",
+    "Gerador",
+    "Gira-discos",
+    "Gravata",
+    "Guarda-fato"
   ],
   "Profissão": [
     "Garçom",
@@ -210,7 +259,14 @@
     "Grafiteiro",
     "Guarda-florestal",
     "Guarda-redes",
-    "Guitarrista"
+    "Guitarrista",
+    "Garagista",
+    "Garimpeiro",
+    "Gelateiro",
+    "Gesseiro",
+    "Guardador",
+    "Guarda-nocturno",
+    "Guia"
   ],
   "Carro": [
     "Galaxie",
@@ -230,7 +286,10 @@
     "Geely",
     "Getz",
     "Great Wall",
-    "GWM"
+    "GWM",
+    "Galant",
+    "GT-R",
+    "G-Wagon"
   ],
   "Cantor": [
     "G2",
@@ -258,7 +317,17 @@
     "Gasso",
     "Gran'Mah",
     "Gisela Silva",
-    "Gaia Beat"
+    "Gaia Beat",
+    "Gabriel O Pensador",
+    "Gaby Moreno",
+    "G-Eazy",
+    "Gente de Zona",
+    "George Ezra",
+    "Gigi D'Agostino",
+    "Giorgia",
+    "Gloria Groove",
+    "Grupo Revelação",
+    "Gucci Mane"
   ],
   "Marca": [
     "G-Star",
@@ -278,7 +347,9 @@
     "Galito's",
     "Galp",
     "Game",
-    "Gmail"
+    "Gmail",
+    "Glovo",
+    "Guinness"
   ],
   "Filme": [
     "Gato de Botas",
@@ -294,7 +365,12 @@
     "Green Book",
     "Guardiões da Galáxia",
     "Guerra nas Estrelas",
-    "Gru"
+    "Gru",
+    "Gente Grande",
+    "Gigantes de Aço",
+    "Grand Torino",
+    "Grinch",
+    "Guerra dos Mundos"
   ],
   "Ator": [
     "Gael García Bernal",
@@ -304,12 +380,27 @@
     "Geoffrey Rush",
     "George Clooney",
     "Gerard Butler",
-    "Gisele Bündchen",
     "Glenn Close",
     "Goldie Hawn",
     "Grace Kelly",
     "Gwyneth Paltrow",
-    "Glória Pires"
+    "Glória Pires",
+    "Gabriel Braga Nunes",
+    "Gabriel Byrne",
+    "Gabrielle Union",
+    "Gabriel Macht",
+    "Gemma Arterton",
+    "Gene Hackman",
+    "Genevieve Nnaji",
+    "Gérard Depardieu",
+    "Giancarlo Esposito",
+    "Gillian Anderson",
+    "Gina Rodriguez",
+    "Giovanna Antonelli",
+    "Gong Li",
+    "Gregory Peck",
+    "Gugu Mbatha-Raw",
+    "Guy Pearce"
   ],
   "Novela": [
     "Gabriela",
@@ -343,13 +434,20 @@
     "Gato das Botas",
     "Génio",
     "Golias",
-    "Gideão"
+    "Gideão",
+    "Gaston",
+    "Genie",
+    "Gizmo",
+    "Godzilla",
+    "Gonzo",
+    "Goofy",
+    "Green Goblin",
+    "Gru"
   ],
   "Capital": [
     "Gaborone",
     "Gaza",
     "George Town",
-    "Georgetown",
     "Ginebra",
     "Gitega",
     "Grand Turk",
@@ -370,20 +468,21 @@
     "Good Vibrations",
     "Gostava de Ter 20 Anos",
     "Gangnam Style",
-    "God's Plan"
+    "God's Plan",
+    "Gasolina",
+    "Gimme Gimme Gimme",
+    "Guantanamera"
   ],
   "Roupa": [
     "Gabardina",
     "Galochas",
     "Galochas de borracha",
     "Gibão",
-    "Gola",
     "Gola alta",
     "Gorgorão",
     "Gorjal",
     "Gorro",
     "Gorros",
-    "Grava",
     "Gravata",
     "Guarda-pó",
     "Gabardine",
@@ -391,16 +490,14 @@
   ],
   "Parte do Corpo": [
     "Gânglio",
-    "Gargalo",
     "Garganta",
     "Gengiva",
     "Glândula",
     "Globo ocular",
     "Glote",
     "Glúteo",
-    "Gomito",
-    "Goteira",
-    "Gémeos"
+    "Gémeos",
+    "Glúteos"
   ],
   "Instrumento": [
     "Gaita",
@@ -417,6 +514,9 @@
     "Guzla",
     "Guitarra acústica",
     "Guitarra eléctrica",
-    "Guitarra elétrica"
+    "Guitarra elétrica",
+    "Guitarra baixo",
+    "Guitarra clássica",
+    "Guitarrone"
   ]
 }

@@ -50,7 +50,14 @@
     "Fulgêncio",
     "Funcho",
     "Filomena",
-    "Febe"
+    "Febe",
+    "Fábio",
+    "Fabíola",
+    "Fedra",
+    "Felício",
+    "Flávio",
+    "Florência",
+    "Florentino"
   ],
   "País": [
     "Federação Russa",
@@ -78,7 +85,10 @@
     "Freetown",
     "Fukuoka",
     "Funchal",
-    "Filipos"
+    "Filipos",
+    "Fafe",
+    "Franceville",
+    "Funhalouro"
   ],
   "Cor": [
     "Fandango",
@@ -86,9 +96,7 @@
     "Ferrugem",
     "Ferrugem-escura",
     "Flamingo",
-    "Flerte",
     "Flor de Lótus",
-    "Floração",
     "Fogo",
     "Folha",
     "Framboesa",
@@ -110,7 +118,12 @@
     "Fura-bucho",
     "Fura-vidas",
     "Furão",
-    "Facocero"
+    "Facocero",
+    "Facochero",
+    "Falcão-peregrino",
+    "Flamingo-rosa",
+    "Francolim",
+    "Frango"
   ],
   "Alimento": [
     "Falafel",
@@ -135,7 +148,35 @@
     "Feijão-manteiga",
     "Feijão-nhemba",
     "Fiambre",
-    "Frango à cafreal"
+    "Frango à cafreal",
+    "Fanta",
+    "Farinha de mandioca",
+    "Farinha de milho",
+    "Farinha de trigo",
+    "Fatias douradas",
+    "Favas",
+    "Feijão-boer",
+    "Feijão-catarino",
+    "Feijão-encarnado",
+    "Feijão-frade",
+    "Feijão-preto",
+    "Feijão-verde",
+    "Fígado",
+    "Fígado de galinha",
+    "Filetes",
+    "Filhoses",
+    "Flocos de milho",
+    "Folha de batata-doce",
+    "Folhas de abóbora",
+    "Folhas de mandioca",
+    "Framboesas",
+    "Frango assado",
+    "Frango grelhado",
+    "Frango piri-piri",
+    "Fricassé",
+    "Fruta",
+    "Frutos secos",
+    "Fubá"
   ],
   "Objeto": [
     "Faca",
@@ -161,7 +202,20 @@
     "Fita-cola",
     "Fogareiro",
     "Frigorífico",
-    "Fronha"
+    "Fronha",
+    "Faqueiro",
+    "Fecho",
+    "Ficha",
+    "Fio de pesca",
+    "Fisga",
+    "Fita adesiva",
+    "Fita métrica",
+    "Foguete",
+    "Foice",
+    "Forno",
+    "Fósforos",
+    "Fotografia",
+    "Fralda"
   ],
   "Profissão": [
     "Farmacêutico",
@@ -191,7 +245,14 @@
     "Flautista",
     "Fotojornalista",
     "Fresador",
-    "Fruteiro"
+    "Fruteiro",
+    "Fabricante",
+    "Farmacêutica",
+    "Figurante",
+    "Fogueiro",
+    "Formador",
+    "Fotógrafa",
+    "Funcionário público"
   ],
   "Carro": [
     "F-150",
@@ -214,7 +275,9 @@
     "Forester",
     "Fortuner",
     "Foton",
-    "Fuso"
+    "Fuso",
+    "FAW",
+    "Fusca"
   ],
   "Cantor": [
     "Fafá de Belém",
@@ -245,7 +308,18 @@
     "Fatoumata Diawara",
     "Filho do Zua",
     "Força Suprema",
-    "Francis Boy"
+    "Francis Boy",
+    "Fábio Jr.",
+    "Faith Evans",
+    "Fanny Lu",
+    "Fernando Daniel",
+    "Fernando Mendes",
+    "Fetty Wap",
+    "Fifth Harmony",
+    "Fiuk",
+    "Florence Welch",
+    "Flo Rida",
+    "Foo Fighters"
   ],
   "Marca": [
     "Faber-Castell",
@@ -264,7 +338,10 @@
     "Fossil",
     "Friskies",
     "Fujifilm",
-    "FNB"
+    "FNB",
+    "Fidelidade",
+    "Fly Emirates",
+    "Fnac"
   ],
   "Filme": [
     "Fantasia",
@@ -280,7 +357,17 @@
     "Frankenstein",
     "Frozen",
     "Full Metal Jacket",
-    "Furioso"
+    "Furioso",
+    "Falcão Negro em Perigo",
+    "Fast & Furious",
+    "Free Guy",
+    "Free Willy",
+    "Frozen - O Reino do Gelo",
+    "Fuga das Galinhas",
+    "Fúria",
+    "Fúria de Titãs",
+    "Fúria sobre Rodas",
+    "Furious 7"
   ],
   "Ator": [
     "Fábio Assunção",
@@ -290,9 +377,17 @@
     "Florence Pugh",
     "Forest Whitaker",
     "Frances McDormand",
-    "Francis McDormand",
     "Frank Grillo",
-    "Fred Astaire"
+    "Fred Astaire",
+    "Fahadh Faasil",
+    "Felicity Huffman",
+    "Filipe Duarte",
+    "Fiona Shaw",
+    "Frank Langella",
+    "Freddie Highmore",
+    "Freddie Prinze Jr.",
+    "Freida Pinto",
+    "Funke Akindele"
   ],
   "Novela": [
     "Favorita",
@@ -304,7 +399,8 @@
     "Floribella",
     "Força de um Desejo",
     "Fuzuê",
-    "Festa é Festa"
+    "Festa é Festa",
+    "Fatmagül"
   ],
   "Personagem": [
     "Fausto",
@@ -323,7 +419,16 @@
     "Frosty",
     "Fubá",
     "Fúria da Noite",
-    "Filho Pródigo"
+    "Filho Pródigo",
+    "Fada dos Dentes",
+    "Fada Madrinha",
+    "Fantasma",
+    "Felix o Gato",
+    "Ferb",
+    "Flintstones",
+    "Fofão",
+    "Fred",
+    "Freddy Krueger"
   ],
   "Capital": [
     "Fagatogo",
@@ -357,15 +462,13 @@
     "Fato",
     "Fato de banho",
     "Fato de treino",
-    "Feltro",
-    "Fivela",
     "Flanela",
-    "Forro",
     "Fralda",
-    "Franja",
     "Fustão",
     "Fato-macaco",
-    "Fraque"
+    "Fraque",
+    "Fardamento",
+    "Fato de macaco"
   ],
   "Parte do Corpo": [
     "Face",
@@ -375,10 +478,10 @@
     "Fémur",
     "Fibula",
     "Fígado",
-    "Flora",
     "Foliculo",
     "Fossa nasal",
-    "Fronte"
+    "Fronte",
+    "Falanges"
   ],
   "Instrumento": [
     "Fagote",
@@ -392,6 +495,8 @@
     "Fujara",
     "Furruco",
     "Ferrinhos",
-    "Flauta doce"
+    "Flauta doce",
+    "Flauta de Pã",
+    "Flauta transversal"
   ]
 }

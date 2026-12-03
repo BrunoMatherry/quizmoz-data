@@ -47,7 +47,10 @@
     "Vitorino",
     "Vivaldo",
     "Viviane",
-    "Vladimiro"
+    "Vladimiro",
+    "Valéria",
+    "Viviana",
+    "Vladimir"
   ],
   "País": [
     "Vanuatu",
@@ -75,7 +78,18 @@
     "Vizela",
     "Vladivostok",
     "Volgograd",
-    "Vilanculos"
+    "Vilanculos",
+    "Valongo",
+    "Valparaíso",
+    "Verona",
+    "Vila Cabral",
+    "Vila do Conde",
+    "Vila Fontes",
+    "Vila Franca de Xira",
+    "Vila Luísa",
+    "Vila Machado",
+    "Vila Pery",
+    "Vila Real de Santo António"
   ],
   "Cor": [
     "Verde",
@@ -95,7 +109,17 @@
     "Verde-claro",
     "Verde-escuro",
     "Verde-limão",
-    "Vermelho-escuro"
+    "Vermelho-escuro",
+    "Verde-bandeira",
+    "Verde-folha",
+    "Verde-maçã",
+    "Verde-menta",
+    "Verde-pistácio",
+    "Vermelhão",
+    "Vermelho-cereja",
+    "Vermelho-tijolo",
+    "Vermelho-tomate",
+    "Vermelho-vivo"
   ],
   "Animal": [
     "Vaca",
@@ -111,7 +135,12 @@
     "Vison",
     "Viúva-negra",
     "Vulture",
-    "Vitelo"
+    "Vitelo",
+    "Varano",
+    "Veado-vermelho",
+    "Víbora-do-gabão",
+    "Vira-pedras",
+    "Vitela"
   ],
   "Alimento": [
     "Vaca atolada",
@@ -126,7 +155,18 @@
     "Virado à paulista",
     "Vitamina de abacate",
     "Vitela",
-    "Vol-au-vent"
+    "Vol-au-vent",
+    "Vagens",
+    "Vegetais",
+    "Verdura",
+    "Verduras",
+    "Vinho branco",
+    "Vinho do Porto",
+    "Vinho tinto",
+    "Vinho verde",
+    "Vísceras",
+    "Vitela assada",
+    "Vodka"
   ],
   "Objeto": [
     "Vagem",
@@ -144,7 +184,16 @@
     "Viga",
     "Violão",
     "Volante",
-    "Ventoinha"
+    "Ventoinha",
+    "Vara de pesca",
+    "Veículo",
+    "Veneziana",
+    "Verniz",
+    "Videojogo",
+    "Viola",
+    "Violino",
+    "Vitrine",
+    "Vitrola"
   ],
   "Profissão": [
     "Vaqueiro",
@@ -166,7 +215,13 @@
     "Vinicultor",
     "Violinista",
     "Vocalista",
-    "Vulcanólogo"
+    "Vulcanólogo",
+    "Vendedeira",
+    "Vendedor ambulante",
+    "Veterinária",
+    "Vigia",
+    "Vinhateiro",
+    "Voluntário"
   ],
   "Carro": [
     "Vantage",
@@ -186,7 +241,10 @@
     "Voyage",
     "Vezel",
     "Vitz",
-    "Voxy"
+    "Voxy",
+    "Venue",
+    "Vito",
+    "Volga"
   ],
   "Cantor": [
     "Vado",
@@ -210,7 +268,19 @@
     "Vintani Nafasse",
     "Vittó",
     "Vladmiro Gonga",
-    "Vlado Coast"
+    "Vlado Coast",
+    "Valesca Popozuda",
+    "Vampire Weekend",
+    "Vanessa Carlton",
+    "Vanessa Paradis",
+    "Vanessa Williams",
+    "Van Halen",
+    "Vanilla Ice",
+    "Vengaboys",
+    "Victor e Leo",
+    "Vitão",
+    "Vusi Nova",
+    "Vybz Kartel"
   ],
   "Marca": [
     "Valentino",
@@ -229,7 +299,9 @@
     "Volvo",
     "Vale",
     "Vaseline",
-    "Vivo"
+    "Vivo",
+    "Vicks",
+    "Visabeira"
   ],
   "Filme": [
     "V de Vingança",
@@ -244,7 +316,14 @@
     "Vozes",
     "Velocidade Furiosa",
     "Venom",
-    "Virgem Margarida"
+    "Virgem Margarida",
+    "Vaiana",
+    "Valente",
+    "Valkyrie",
+    "Vanilla Sky",
+    "Vingadores Guerra Infinita",
+    "Vingadores Ultimato",
+    "Vizinhos"
   ],
   "Ator": [
     "Val Kilmer",
@@ -258,7 +337,19 @@
     "Viola Davis",
     "Vivien Leigh",
     "Van Damme",
-    "Ving Rhames"
+    "Ving Rhames",
+    "Vanessa Kirby",
+    "Vanessa Redgrave",
+    "Vanessa Williams",
+    "Van Vicker",
+    "Vera Farmiga",
+    "Vicky Krieps",
+    "Victoria Guerra",
+    "Vidya Balan",
+    "Virgílio Castelo",
+    "Vítor Norte",
+    "Vivica A. Fox",
+    "Vladimir Brichta"
   ],
   "Novela": [
     "Vale Tudo",
@@ -270,7 +361,9 @@
     "Vidas Opostas",
     "Vila Madalena",
     "Vitória",
-    "Viver a Vida"
+    "Viver a Vida",
+    "Vai na Fé",
+    "Verdades Secretas II"
   ],
   "Personagem": [
     "Vaca Amarela",
@@ -284,7 +377,12 @@
     "Vision",
     "Vito Corleone",
     "Viúva Negra",
-    "Voldemort"
+    "Voldemort",
+    "Vader",
+    "Vampirinha",
+    "Vanellope",
+    "Violeta",
+    "Vovó Donalda"
   ],
   "Capital": [
     "Vaduz",
@@ -296,7 +394,8 @@
     "Vila",
     "Vilnius",
     "Vitória",
-    "Victoria"
+    "Victoria",
+    "Vienciana"
   ],
   "Música": [
     "Valerie",
@@ -309,10 +408,10 @@
     "Viva la Vida",
     "Vois sur ton chemin",
     "Volare",
-    "Vou de Táxi"
+    "Vou de Táxi",
+    "Vivir Mi Vida"
   ],
   "Roupa": [
-    "Veludo",
     "Veste",
     "Veste africana",
     "Veste militar",
@@ -321,7 +420,6 @@
     "Vestido longo",
     "Vestuário",
     "Véu",
-    "Viscose",
     "Visor"
   ],
   "Parte do Corpo": [
@@ -337,7 +435,9 @@
     "Vesícula biliar",
     "Voz",
     "Ventre",
-    "Virilha"
+    "Virilha",
+    "Veias",
+    "Vísceras"
   ],
   "Instrumento": [
     "Valiha",
@@ -351,6 +451,8 @@
     "Violino",
     "Violoncelo",
     "Valimba",
-    "Viola-baixo"
+    "Viola-baixo",
+    "Viola de arco",
+    "Vuvuzela"
   ]
 }

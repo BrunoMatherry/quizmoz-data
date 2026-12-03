@@ -40,13 +40,15 @@
     "Humbertina",
     "Humberto",
     "Hlulani",
-    "Hortência"
+    "Hortência",
+    "Hernâni"
   ],
   "País": [
     "Haiti",
     "Holanda",
     "Honduras",
-    "Hungria"
+    "Hungria",
+    "Hong Kong"
   ],
   "Cidade": [
     "Halifax",
@@ -67,7 +69,11 @@
     "Hwange",
     "Hyderabad",
     "Homoíne",
-    "Hebrom"
+    "Hebrom",
+    "Haia",
+    "Harar",
+    "Hargeisa",
+    "Hulene"
   ],
   "Cor": [
     "Havana",
@@ -81,20 +87,23 @@
     "Honeydew",
     "Hortênsia",
     "Hot Pink",
-    "Hortelã"
+    "Hortelã",
+    "Hena"
   ],
   "Animal": [
     "Haddock",
-    "Halcão",
     "Hamster",
     "Harpia",
     "Hermit",
-    "Híbrido",
     "Hiena",
     "Hipopótamo",
     "Hírax",
     "Hoatzin",
-    "Hydra"
+    "Hydra",
+    "Hadeda",
+    "Híbis",
+    "Hiena-malhada",
+    "Hipopótamo-pigmeu"
   ],
   "Alimento": [
     "Hadoque",
@@ -108,7 +117,9 @@
     "Hortelã",
     "Hóstia",
     "Hot-dog",
-    "Hummus"
+    "Hummus",
+    "Hortaliças",
+    "Hortelã-pimenta"
   ],
   "Objeto": [
     "Haltere",
@@ -123,7 +134,9 @@
     "Hipódromo",
     "Holofote",
     "Hover",
-    "Harmónica"
+    "Harmónica",
+    "Helicóptero",
+    "Humidificador"
   ],
   "Profissão": [
     "Harpista",
@@ -141,7 +154,9 @@
     "Hospedeira",
     "Hidrógrafo",
     "Hipnotizador",
-    "Humorista"
+    "Humorista",
+    "Herborista",
+    "Hortelão"
   ],
   "Carro": [
     "H1",
@@ -160,13 +175,14 @@
     "Hyundai",
     "Hardbody",
     "Harrier",
-    "Hiace"
+    "Hiace",
+    "H100",
+    "Hijet"
   ],
   "Cantor": [
     "H.E.R.",
     "Halsey",
     "Hank Williams",
-    "Hans Zimmer",
     "Harry Styles",
     "Helena Paparizou",
     "Henrique e Juliano",
@@ -186,7 +202,11 @@
     "Héritier Watanabe",
     "Habib Koité",
     "Hernâni",
-    "Hortêncio Langa"
+    "Hortêncio Langa",
+    "Haddaway",
+    "Hall & Oates",
+    "Hector Lavoe",
+    "Hungria Hip Hop"
   ],
   "Marca": [
     "H&M",
@@ -207,7 +227,11 @@
     "Hyatt",
     "Hyundai",
     "Hansa",
-    "Hisense"
+    "Hisense",
+    "Haribo",
+    "Hollard",
+    "Hoover",
+    "Huggies"
   ],
   "Filme": [
     "Hairspray",
@@ -224,7 +248,14 @@
     "Hulk",
     "Hunger Games",
     "Homem-Aranha",
-    "Hotel Ruanda"
+    "Hotel Ruanda",
+    "Hancock",
+    "Happy Feet",
+    "Hellboy",
+    "Hostel",
+    "Hotel Rwanda",
+    "Hotel Transylvania",
+    "Hugo"
   ],
   "Ator": [
     "Halle Berry",
@@ -238,7 +269,16 @@
     "Hugh Grant",
     "Hugh Jackman",
     "Hugo Weaving",
-    "Humphrey Bogart"
+    "Humphrey Bogart",
+    "Hailee Steinfeld",
+    "Halit Ergenç",
+    "Hande Erçel",
+    "Hayley Atwell",
+    "Heather Graham",
+    "Helen Hunt",
+    "Hilary Duff",
+    "Hrithik Roshan",
+    "Hugh Laurie"
   ],
   "Novela": [
     "Haja Coração",
@@ -265,7 +305,13 @@
     "Homem-Formiga",
     "Homer Simpson",
     "Hulk",
-    "Hermione"
+    "Hermione",
+    "Hannah Montana",
+    "Hello Kitty",
+    "Hipopótamo Gloria",
+    "Hiro",
+    "Homer",
+    "Hugo"
   ],
   "Capital": [
     "Hague",
@@ -293,12 +339,16 @@
     "Hymn for the Weekend",
     "Heal the World",
     "Hello",
-    "Hotline Bling"
+    "Hotline Bling",
+    "Hakuna Matata",
+    "Happier Than Ever",
+    "Hasta Siempre",
+    "Havana",
+    "How Far I'll Go"
   ],
   "Roupa": [
     "Hábito",
     "Halterneck",
-    "Hameca",
     "Hanbek",
     "Haori",
     "Harem",
@@ -310,10 +360,6 @@
   ],
   "Parte do Corpo": [
     "Hálux",
-    "Haste",
-    "Hematócito",
-    "Hemorroidas",
-    "Hérnia",
     "Hímen",
     "Hipófise",
     "Hipotálamo",

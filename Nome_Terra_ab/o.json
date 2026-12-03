@@ -81,7 +81,11 @@
     "Ouro Preto",
     "Ovar",
     "Oviedo",
-    "Oxford"
+    "Oxford",
+    "Odivelas",
+    "Osaca",
+    "Oshakati",
+    "Oudtshoorn"
   ],
   "Cor": [
     "Obsidiana",
@@ -93,7 +97,6 @@
     "Opalina",
     "Orquídea",
     "Ostra",
-    "Ouriço",
     "Ouro",
     "Ouro-velho"
   ],
@@ -113,7 +116,9 @@
     "Ovelha",
     "Oribi",
     "Osga",
-    "Ouriço-cacheiro"
+    "Ouriço-cacheiro",
+    "Órix",
+    "Ovelha-merino"
   ],
   "Alimento": [
     "Oatmeal",
@@ -126,7 +131,14 @@
     "Ovo de Páscoa",
     "Ovos mexidos",
     "Ovo cozido",
-    "Ovo estrelado"
+    "Ovo estrelado",
+    "Óleo",
+    "Óleo de girassol",
+    "Óleo de palma",
+    "Orégãos",
+    "Orelha",
+    "Ostras",
+    "Ovos cozidos"
   ],
   "Objeto": [
     "Obelisco",
@@ -142,7 +154,8 @@
     "Osso",
     "Ouro",
     "Ornamento",
-    "Odre"
+    "Odre",
+    "Óculos de sol"
   ],
   "Profissão": [
     "Obstetra",
@@ -173,7 +186,8 @@
     "Orador",
     "Ordenhador",
     "Ortodontista",
-    "Ortoptista"
+    "Ortoptista",
+    "Organizador"
   ],
   "Carro": [
     "Octavia",
@@ -186,7 +200,8 @@
     "Optima",
     "Orlando",
     "Outback",
-    "Outlander"
+    "Outlander",
+    "Opala"
   ],
   "Cantor": [
     "O Rappa",
@@ -217,7 +232,13 @@
     "Os Kalibrados",
     "Os Lambas",
     "Os Moikanos",
-    "Os Man Neto"
+    "Os Man Neto",
+    "Olodum",
+    "Omarion",
+    "Orishas",
+    "Os Paralamas do Sucesso",
+    "Os Tribalistas",
+    "Outkast"
   ],
   "Marca": [
     "O Boticário",
@@ -236,7 +257,9 @@
     "Osklen",
     "Osram",
     "Otis",
-    "Ovation"
+    "Ovation",
+    "Olympikus",
+    "Oral-B"
   ],
   "Filme": [
     "O Chef",
@@ -255,18 +278,55 @@
     "O Rei Leão",
     "O Senhor dos Anéis",
     "Os Vingadores",
-    "O Último Voo do Flamingo"
+    "O Último Voo do Flamingo",
+    "O Cavaleiro das Trevas",
+    "O Corcunda de Notre Dame",
+    "O Exorcista",
+    "O Exterminador Implacável",
+    "O Fabuloso Destino de Amélie Poulain",
+    "O Gigante de Ferro",
+    "O Grande Gatsby",
+    "O Grande Kilapy",
+    "O Homem Aranha",
+    "O Jardim do Outro Homem",
+    "O Jardineiro Fiel",
+    "Olha Quem Fala",
+    "O Lobo de Wall Street",
+    "O Mágico de Oz",
+    "O Menino do Pijama às Riscas",
+    "Onward",
+    "Operação Dragão",
+    "O Pianista",
+    "O Poderoso Chefão",
+    "O Príncipe do Egito",
+    "O Quinto Elemento",
+    "O Resgate do Soldado Ryan",
+    "Os Caça-Fantasmas",
+    "Os Croods",
+    "Os Fantasmas de Scrooge",
+    "Os Goonies",
+    "O Show de Truman",
+    "Os Incríveis",
+    "Os Pinguins de Madagáscar",
+    "Os Smurfs",
+    "Ouija",
+    "O Último Samurai"
   ],
   "Ator": [
     "Olivia Colman",
     "Omar Sy",
-    "Oprah Winfrey",
     "Orlando Bloom",
     "Orlando Drummond",
     "Oscar Isaac",
     "Otávio Augusto",
     "Owen Wilson",
-    "Octavia Spencer"
+    "Octavia Spencer",
+    "Olivia de Havilland",
+    "Olivia Munn",
+    "Olivia Wilde",
+    "Omari Hardwick",
+    "Omotola Jalade",
+    "Osita Iheme"
   ],
   "Novela": [
     "O Beijo do Vampiro",
@@ -278,7 +338,14 @@
     "O Salvador da Pátria",
     "Olho no Olho",
     "Os Mutantes",
-    "Os Dez Mandamentos"
+    "Os Dez Mandamentos",
+    "O Astro",
+    "O Bem-Amado",
+    "O Dono do Mundo",
+    "Orgulho e Paixão",
+    "O Sétimo Guardião",
+    "Os Ricos Também Choram",
+    "Ouro Verde"
   ],
   "Personagem": [
     "Obelix",
@@ -290,7 +357,11 @@
     "Orfeu",
     "Oscar",
     "Ovelha Choné",
-    "Olívia Palito"
+    "Olívia Palito",
+    "Obi-Wan Kenobi",
+    "Oliver",
+    "Ônix",
+    "Oogway"
   ],
   "Capital": [
     "Oranjestad",
@@ -316,7 +387,9 @@
     "Ordinary World",
     "Otherside",
     "Over the Rainbow",
-    "One Love"
+    "One Love",
+    "Ó Gente da Minha Terra",
+    "Os Sinos de Belém"
   ],
   "Roupa": [
     "Obi",
@@ -325,8 +398,6 @@
     "Opera gloves",
     "Orelhas de abafar",
     "Orelheiras",
-    "Organza",
-    "Ornato",
     "Outwear",
     "Overalls",
     "Overcoat",
@@ -340,9 +411,11 @@
     "Orelha",
     "Órgão",
     "Osso",
-    "Ouriço",
     "Ouvido",
-    "Ovario"
+    "Ovario",
+    "Olhos",
+    "Ossos",
+    "Ovários"
   ],
   "Instrumento": [
     "Oboé",

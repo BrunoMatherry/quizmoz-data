@@ -52,7 +52,10 @@
     "Zuriel",
     "Zuro",
     "Zainabo",
-    "Zebedeu"
+    "Zebedeu",
+    "Zainab",
+    "Zefanias",
+    "Zuraida"
   ],
   "País": [
     "Zaire",
@@ -76,11 +79,14 @@
     "Zonguldak",
     "Zumbo",
     "Zurique",
-    "Zóbuè"
+    "Zóbuè",
+    "Zavala",
+    "Zimpeto",
+    "Zomba",
+    "Zona Verde"
   ],
   "Cor": [
     "Zaffre",
-    "Zambeze",
     "Zarcão",
     "Zebra",
     "Zinco",
@@ -98,7 +104,9 @@
     "Zebu",
     "Zebu-africano",
     "Zibelina",
-    "Zorrilho"
+    "Zorrilho",
+    "Zarro",
+    "Zebra-de-burchell"
   ],
   "Alimento": [
     "Zabaglione",
@@ -109,7 +117,8 @@
     "Zimbro",
     "Ziti",
     "Zucchini",
-    "Zuppa toscana"
+    "Zuppa toscana",
+    "Zurrapa"
   ],
   "Objeto": [
     "Zarabatana",
@@ -121,7 +130,8 @@
     "Zíper de metal",
     "Zootrópio",
     "Zimbório",
-    "Zabumba"
+    "Zabumba",
+    "Zip"
   ],
   "Profissão": [
     "Zangão",
@@ -134,7 +144,10 @@
     "Zoólogo",
     "Zoonologista",
     "Zootecnista",
-    "Zabumbeiro"
+    "Zabumbeiro",
+    "Zootécnico",
+    "Zungueira",
+    "Zungueiro"
   ],
   "Carro": [
     "Z-performance",
@@ -145,7 +158,8 @@
     "Zagato",
     "Zaporozhets",
     "Zoe",
-    "Zonda"
+    "Zonda",
+    "Zastava"
   ],
   "Cantor": [
     "Zaida Chitsulo",
@@ -164,7 +178,17 @@
     "Zena Bakar",
     "ZAV",
     "Zito Chimbia",
-    "Zona 5"
+    "Zona 5",
+    "Zac Brown",
+    "Zack Knight",
+    "Zara Larsson",
+    "Zayn",
+    "Zeca Baleiro",
+    "Zé Neto e Cristiano",
+    "Zé Ramalho",
+    "Zoe Wees",
+    "Zucchero",
+    "ZZ Top"
   ],
   "Marca": [
     "Zalando",
@@ -187,7 +211,8 @@
     "Zorba o Grego",
     "Zorro",
     "Zulu",
-    "Zootrópolis"
+    "Zootrópolis",
+    "Zodíaco"
   ],
   "Ator": [
     "Zac Efron",
@@ -197,7 +222,11 @@
     "Zendaya",
     "Zezé Motta",
     "Zhao Wei",
-    "Zoe Saldana"
+    "Zoe Saldana",
+    "Zachary Quinto",
+    "Zazie Beetz",
+    "Zoe Kravitz",
+    "Zooey Deschanel"
   ],
   "Novela": [
     "Zangada",
@@ -221,12 +250,17 @@
     "Zorro",
     "Zuko",
     "Zurg",
-    "Zaqueu"
+    "Zaqueu",
+    "Zagor",
+    "Zazu",
+    "Zig",
+    "Zoro"
   ],
   "Capital": [
     "Zagreb",
     "Zanzibar",
-    "Zululândia"
+    "Zululândia",
+    "Zagrebe"
   ],
   "Música": [
     "Zanga de Amor",
@@ -253,12 +287,10 @@
   "Parte do Corpo": [
     "Zigapófise",
     "Zigomático",
-    "Zigoto",
-    "Zigoto humano",
-    "Zona",
     "Zona erógena",
     "Zona pelúcida",
-    "Zónula de Zinn"
+    "Zónula de Zinn",
+    "Zigoma"
   ],
   "Instrumento": [
     "Zafoon",
@@ -269,6 +301,8 @@
     "Zither",
     "Zongora",
     "Zurna",
-    "Zabumba"
+    "Zabumba",
+    "Zampoña",
+    "Zanza"
   ]
 }

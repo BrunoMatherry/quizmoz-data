@@ -65,7 +65,14 @@
     "Ezequias",
     "Eva",
     "Elizabete",
-    "Elcana"
+    "Elcana",
+    "Elton",
+    "Ema",
+    "Emílio",
+    "Emma",
+    "Eric",
+    "Erica",
+    "Estefânia"
   ],
   "País": [
     "Egito",
@@ -85,7 +92,8 @@
     "Eslovénia",
     "Essuatíni",
     "Estados Unidos da América",
-    "EUA"
+    "EUA",
+    "Emirados"
   ],
   "Cidade": [
     "Edimburgo",
@@ -106,7 +114,13 @@
     "Eugene",
     "Évora",
     "Emaús",
-    "Éfeso"
+    "Éfeso",
+    "East London",
+    "Ekurhuleni",
+    "Eráti",
+    "Estoril",
+    "Estremoz",
+    "Estugarda"
   ],
   "Cor": [
     "Ébano",
@@ -118,7 +132,6 @@
     "Escarlate",
     "Escuro",
     "Esmeralda",
-    "Esponja",
     "Espuma",
     "Esverdeado",
     "Eucalipto",
@@ -140,7 +153,13 @@
     "Estorninho",
     "Estrela-do-mar",
     "Esturjão",
-    "Elande"
+    "Elande",
+    "Elefante-africano",
+    "Elefante-marinho",
+    "Embuá",
+    "Emu",
+    "Escorpião-negro",
+    "Esquilo-voador"
   ],
   "Alimento": [
     "Edamame",
@@ -159,7 +178,17 @@
     "Espinafre",
     "Espresso",
     "Estrogonofe",
-    "Estufado"
+    "Estufado",
+    "Eclair",
+    "Empadas",
+    "Enchidos",
+    "Ervilhas",
+    "Escalopes",
+    "Esparguete à bolonhesa",
+    "Esparregado",
+    "Espetadas",
+    "Espinafres",
+    "Esturjão"
   ],
   "Objeto": [
     "Eixo",
@@ -185,7 +214,19 @@
     "Esteira",
     "Ecrã",
     "Embalagem",
-    "Esquadro"
+    "Esquadro",
+    "Elevador",
+    "Enxugador",
+    "Escova do cabelo",
+    "Escumadeira",
+    "Esfregona",
+    "Espeto",
+    "Esquentador",
+    "Estátua",
+    "Esteira de palha",
+    "Estendal",
+    "Estilingue",
+    "Estufa"
   ],
   "Profissão": [
     "Ecologista",
@@ -224,7 +265,20 @@
     "Escuteiro",
     "Espeleólogo",
     "Estofador",
-    "Estudante"
+    "Estudante",
+    "Educadora",
+    "Eletricista de automóveis",
+    "Embalador",
+    "Empregada de limpeza",
+    "Empregado",
+    "Empregado de balcão",
+    "Empregado de escritório",
+    "Empreiteiro",
+    "Encarregado",
+    "Enfermeiro-chefe",
+    "Engraxador",
+    "Escultora",
+    "Exportador"
   ],
   "Carro": [
     "E-Type",
@@ -240,7 +294,10 @@
     "Evoque",
     "Excalibur",
     "Explorer",
-    "Everest"
+    "Everest",
+    "Eclipse Cross",
+    "Estima",
+    "Every"
   ],
   "Cantor": [
     "Ed Sheeran",
@@ -256,7 +313,6 @@
     "Eric Clapton",
     "Erykah Badu",
     "Euclides",
-    "Eusébio",
     "Eve",
     "Edmázia Mayembe",
     "Elvira Viegas",
@@ -276,7 +332,16 @@
     "Eva Rap Diva",
     "Elenco da Paz",
     "Edizila",
-    "Ex3mo Signo"
+    "Ex3mo Signo",
+    "E-40",
+    "Eduardo Costa",
+    "Elba Ramalho",
+    "Ella Fitzgerald",
+    "Ellen Oléria",
+    "Ellie Goulding",
+    "Eros Ramazzotti",
+    "Estopa",
+    "Evanescence"
   ],
   "Marca": [
     "EA Sports",
@@ -296,7 +361,10 @@
     "Evian",
     "Ecobank",
     "e-Mola",
-    "Engen"
+    "Engen",
+    "Econet",
+    "EDM",
+    "Ethiopian Airlines"
   ],
   "Filme": [
     "E o Vento Levou",
@@ -313,7 +381,14 @@
     "Eternal Sunshine",
     "Ex Machina",
     "E.T.",
-    "Exterminador Implacável"
+    "Exterminador Implacável",
+    "Elvis",
+    "Era Uma Vez em Hollywood",
+    "Escola de Rock",
+    "Esquadrão Suicida",
+    "Eternos",
+    "Eu, Robô",
+    "Everest"
   ],
   "Ator": [
     "Eddie Murphy",
@@ -329,7 +404,18 @@
     "Emma Watson",
     "Ethan Hawke",
     "Eva Green",
-    "Eva Longoria"
+    "Eva Longoria",
+    "Eduardo Moscovis",
+    "Elizabeth Olsen",
+    "Eliza Dushku",
+    "Emilio Estevez",
+    "Emma Thompson",
+    "Emmy Rossum",
+    "Engin Akyürek",
+    "Eric Bana",
+    "Eric Dane",
+    "Ewan McGregor",
+    "Ezra Miller"
   ],
   "Novela": [
     "Em Família",
@@ -344,7 +430,8 @@
     "Eterna Magia",
     "Explode Coração",
     "Escrava Mãe",
-    "Esmeralda"
+    "Esmeralda",
+    "Esperança"
   ],
   "Personagem": [
     "Edna Moda",
@@ -368,7 +455,13 @@
     "Elias",
     "Esaú",
     "Eliseu",
-    "Ezequiel"
+    "Ezequiel",
+    "Ed Edd e Eddy",
+    "Edna",
+    "Edward Mãos de Tesoura",
+    "Eevee",
+    "Emília",
+    "Eric"
   ],
   "Capital": [
     "Edimburgo",
@@ -395,7 +488,10 @@
     "Every Breath You Take",
     "Evidências",
     "Elisa Gomara Saia",
-    "Essence"
+    "Essence",
+    "Eduardo e Mônica",
+    "Exagerado",
+    "Eye of the Tiger"
   ],
   "Roupa": [
     "Echarpe",
@@ -406,9 +502,9 @@
     "Espartilho",
     "Esportivo",
     "Esqui",
-    "Estampa",
     "Estola",
-    "Estolão"
+    "Estolão",
+    "Espadrilhas"
   ],
   "Parte do Corpo": [
     "Encefalo",
@@ -427,9 +523,6 @@
   ],
   "Instrumento": [
     "Ektar",
-    "Electronica",
-    "Elétrica",
-    "Elétrico",
     "English horn",
     "Erh-hu",
     "Erhu",

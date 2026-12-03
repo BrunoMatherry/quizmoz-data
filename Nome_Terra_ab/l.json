@@ -93,7 +93,15 @@
     "Lurdes",
     "Lutgarda",
     "Luzia",
-    "Loide"
+    "Loide",
+    "Lenita",
+    "Lino",
+    "Lisete",
+    "Lizete",
+    "Lourdes",
+    "Luana",
+    "Lucília",
+    "Lucinda"
   ],
   "País": [
     "Laos",
@@ -105,7 +113,8 @@
     "Liechtenstein",
     "Lituânia",
     "Luxemburgo",
-    "Lesotho"
+    "Lesotho",
+    "Listenstaine"
   ],
   "Cidade": [
     "L'Aquila",
@@ -176,7 +185,19 @@
     "Luabo",
     "Lugela",
     "Lumbo",
-    "Laodiceia"
+    "Laodiceia",
+    "Ladysmith",
+    "Larde",
+    "Laulane",
+    "Liberdade",
+    "Liúpo",
+    "Livingstone",
+    "Lobamba",
+    "Lobatse",
+    "Loulé",
+    "Lourenço Marques",
+    "Lüderitz",
+    "Luena"
   ],
   "Cor": [
     "Laca",
@@ -192,7 +213,9 @@
     "Lótus",
     "Lunar",
     "Lustre",
-    "Laranja-escuro"
+    "Laranja-escuro",
+    "Laranja-avermelhado",
+    "Laranja-claro"
   ],
   "Animal": [
     "Lagarta",
@@ -216,7 +239,18 @@
     "Lula-gigante",
     "Lagostim",
     "Leoa",
-    "Linguado"
+    "Linguado",
+    "Lagarto-monitor",
+    "Lamantino",
+    "Lavandisca",
+    "Lebre-africana",
+    "Leitão",
+    "Leopardo-das-neves",
+    "Libelinha",
+    "Lince-ibérico",
+    "Lingueirão",
+    "Lombriga",
+    "Lúcio"
   ],
   "Alimento": [
     "Lagosta",
@@ -239,7 +273,19 @@
     "Lombo",
     "Lula",
     "Lulas",
-    "Leite de coco"
+    "Leite de coco",
+    "Lagosta grelhada",
+    "Lagostim",
+    "Lanche",
+    "Lardo",
+    "Leite achocolatado",
+    "Leite de vaca",
+    "Leite em pó",
+    "Lentilhas",
+    "Limonada",
+    "Lingueirão",
+    "Lombo de porco",
+    "Louro"
   ],
   "Objeto": [
     "Lâmina",
@@ -262,7 +308,23 @@
     "Lustre",
     "Luva",
     "Lençol",
-    "Linha"
+    "Linha",
+    "Lamparina",
+    "Lanterna de bolso",
+    "Lápis de cor",
+    "Lava-loiça",
+    "Lava-loiças",
+    "Lavatório",
+    "Leitor de CD",
+    "Lenha",
+    "Leque",
+    "Ligadura",
+    "Lima",
+    "Lima de unhas",
+    "Liquidificador",
+    "Lixo",
+    "Luvas",
+    "Luz"
   ],
   "Profissão": [
     "Lactarista",
@@ -289,7 +351,11 @@
     "Legista",
     "Livreiro",
     "Lubrificador",
-    "Luthier"
+    "Luthier",
+    "Lavador de carros",
+    "Leccionador",
+    "Limpador",
+    "Locutor de rádio"
   ],
   "Carro": [
     "L200",
@@ -309,7 +375,9 @@
     "Linea",
     "Logan",
     "Lotus",
-    "Lumina"
+    "Lumina",
+    "Legend",
+    "Lucid"
   ],
   "Cantor": [
     "Lady Gaga",
@@ -357,7 +425,25 @@
     "Lurhany",
     "L'vincy",
     "Livongh",
-    "Lil Jainy Chantel"
+    "Lil Jainy Chantel",
+    "La Roux",
+    "Lauryn Hill",
+    "Lecrae",
+    "Leona Lewis",
+    "Leonardo",
+    "Léo Santana",
+    "Lewis Capaldi",
+    "Liam Payne",
+    "Lil Baby",
+    "Lil Nas X",
+    "Lil Peep",
+    "Lil Uzi Vert",
+    "LL Cool J",
+    "Los Del Río",
+    "Louis Tomlinson",
+    "Ludacris",
+    "Luiz Gonzaga",
+    "Lukas Graham"
   ],
   "Marca": [
     "L'Occitane",
@@ -384,7 +470,15 @@
     "Lonsdale",
     "Lux",
     "LAM",
-    "Letshego"
+    "Letshego",
+    "Lays",
+    "Leroy Merlin",
+    "Lidl",
+    "Likee",
+    "LinkedIn",
+    "Lotto",
+    "Lufthansa",
+    "Luso"
   ],
   "Filme": [
     "La La Land",
@@ -403,7 +497,16 @@
     "Logan",
     "Lolita",
     "Lord of the Rings",
-    "Lost in Translation"
+    "Lost in Translation",
+    "Labirinto do Fauno",
+    "Liga da Justiça",
+    "Lilo e Stitch",
+    "Linha Mortal",
+    "Looper",
+    "Loucademia de Polícia",
+    "Luca",
+    "Lucy",
+    "Lutador"
   ],
   "Ator": [
     "Lady Gaga",
@@ -419,7 +522,25 @@
     "Luana Piovani",
     "Lucas Hedges",
     "Lupita Nyong'o",
-    "Lucrécia Paco"
+    "Lucrécia Paco",
+    "Lana Turner",
+    "Lee Pace",
+    "Lena Headey",
+    "Leslie Mann",
+    "Letitia Wright",
+    "Liam Hemsworth",
+    "Lily James",
+    "Lily Rose Depp",
+    "Linda Hamilton",
+    "Lindsay Lohan",
+    "Liza Minnelli",
+    "Lorraine Bracco",
+    "Louis Gossett Jr.",
+    "Lucy Hale",
+    "Lucy Liu",
+    "Luísa Cruz",
+    "Luke Evans",
+    "Luke Wilson"
   ],
   "Novela": [
     "Labirinto",
@@ -456,7 +577,18 @@
     "Lucky Luke",
     "Lula Molusco",
     "Lázaro",
-    "Ló"
+    "Ló",
+    "Lady",
+    "Lanterna Verde",
+    "Leão Covarde",
+    "Linguini",
+    "Lisa",
+    "Lola Bunny",
+    "Lorax",
+    "Lumière",
+    "Lupin",
+    "Lupin III",
+    "Lurch"
   ],
   "Capital": [
     "La Paz",
@@ -497,24 +629,25 @@
     "Love Story",
     "Lambada",
     "Last Last",
-    "Love Nwantiti"
+    "Love Nwantiti",
+    "Lisboa Menina e Moça",
+    "Livin' la Vida Loca",
+    "Love Yourself"
   ],
   "Roupa": [
-    "Lã",
     "Laço",
     "Legging",
     "Leggings",
     "Lenço",
     "Leotard",
-    "Leque",
     "Lingerie",
-    "Linho",
     "Longuete",
     "Luto",
     "Luva cirúrgica",
     "Luvas",
     "Lenço de cabeça",
-    "Luva"
+    "Luva",
+    "Lenço de pescoço"
   ],
   "Parte do Corpo": [
     "Lábio",
@@ -526,7 +659,9 @@
     "Lobo frontal",
     "Lóbulo",
     "Lombar",
-    "Lóbulo da orelha"
+    "Lóbulo da orelha",
+    "Lábios",
+    "Lágrima"
   ],
   "Instrumento": [
     "Langspil",

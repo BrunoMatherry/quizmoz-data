@@ -57,12 +57,14 @@
     "Kyara",
     "Kyle",
     "Kylian",
-    "Khensani"
+    "Khensani",
+    "Khadija"
   ],
   "País": [
     "Kiribati",
     "Kosovo",
-    "Kuwait"
+    "Kuwait",
+    "Koweit"
   ],
   "Cidade": [
     "Kabwe",
@@ -122,11 +124,25 @@
     "KaMaxakeni",
     "KaMpfumo",
     "KaMubukwana",
-    "KaTembe"
+    "KaTembe",
+    "Kadoma",
+    "Kandahar",
+    "KaNhlamankulu",
+    "Kankan",
+    "KaNyaka",
+    "Karonga",
+    "Kasama",
+    "Kasane",
+    "Kasungu",
+    "Katima Mulilo",
+    "Kigoma",
+    "Kisangani",
+    "Kolwezi",
+    "Krugersdorp",
+    "Kwekwe"
   ],
   "Cor": [
     "Kaki",
-    "Kanza",
     "Kelly Green",
     "Keppel",
     "Khaki",
@@ -134,7 +150,6 @@
     "Kobe",
     "Kobicha",
     "Kraft",
-    "Krypton",
     "Kumquat"
   ],
   "Animal": [
@@ -206,7 +221,8 @@
     "Kona",
     "KTM",
     "Kuga",
-    "KB"
+    "KB",
+    "Kwid"
   ],
   "Cantor": [
     "K'naan",
@@ -253,7 +269,16 @@
     "Kelson Most Wanted",
     "Kid MC",
     "Kelly Silva",
-    "Konde"
+    "Konde",
+    "Kali Uchis",
+    "Kaytranada",
+    "K-Ci & JoJo",
+    "Keith Sweat",
+    "Keyshia Cole",
+    "Kirk Franklin",
+    "K-Maro",
+    "Kodak Black",
+    "KSI"
   ],
   "Marca": [
     "Kadosh",
@@ -265,7 +290,6 @@
     "Kawasaki",
     "Keds",
     "Kellogg's",
-    "Kelloggs",
     "Kenner",
     "Kenwood",
     "Kenzo",
@@ -286,7 +310,12 @@
     "Kraft",
     "Kross",
     "Kway",
-    "Kymco"
+    "Kymco",
+    "Kenya Airways",
+    "Kinder",
+    "Kit Kat",
+    "Komatsu",
+    "Kwai"
   ],
   "Filme": [
     "K-19",
@@ -298,7 +327,10 @@
     "Kingsman",
     "Kramer vs. Kramer",
     "Kung Fu Panda",
-    "Kiriku e a Feiticeira"
+    "Kiriku e a Feiticeira",
+    "Kick-Ass",
+    "Kubo",
+    "Kung Fu Hustle"
   ],
   "Ator": [
     "Kate Winslet",
@@ -311,14 +343,41 @@
     "Kirk Douglas",
     "Kirsten Dunst",
     "Kristen Stewart",
-    "Kurt Russell"
+    "Kurt Russell",
+    "Kajol",
+    "Kaley Cuoco",
+    "Kareena Kapoor",
+    "Karen Gillan",
+    "Kate Beckinsale",
+    "Kate Henshaw",
+    "Kate Hudson",
+    "Kate Mara",
+    "Kate Mulgrew",
+    "Katherine Heigl",
+    "Katie Holmes",
+    "Kelly Preston",
+    "Kenan İmirzalıoğlu",
+    "Kenan Thompson",
+    "Kenneth Branagh",
+    "Kerem Bürsin",
+    "Kerry Washington",
+    "Kiefer Sutherland",
+    "Kit Harington",
+    "Kristen Bell",
+    "Kristen Wiig",
+    "Kristin Chenoweth",
+    "Kunal Khemu",
+    "Kunle Afolayan",
+    "Kıvanç Tatlıtuğ",
+    "Kyle Chandler"
   ],
   "Novela": [
     "Kally's Mashup",
     "Kananga do Japão",
     "Karma",
     "Kassandra",
-    "Kubanacan"
+    "Kubanacan",
+    "Kara Sevda"
   ],
   "Personagem": [
     "Kakashi",
@@ -338,7 +397,12 @@
     "Krypto",
     "Kylo Ren",
     "Kiko",
-    "Kiriku"
+    "Kiriku",
+    "Kaa",
+    "Kenny",
+    "Knuckles",
+    "Kung Fu Panda",
+    "Kuzco"
   ],
   "Capital": [
     "Kampala",
@@ -374,15 +438,13 @@
     "Kanzu",
     "Keffiyeh",
     "Kilt",
-    "Kimono",
-    "Kway"
+    "Kimono"
   ],
   "Parte do Corpo": [
     "Karatina",
     "Kera",
     "Keratina",
     "Keratinocytes",
-    "Kilo",
     "Knee",
     "Kneecap",
     "Knuckle"

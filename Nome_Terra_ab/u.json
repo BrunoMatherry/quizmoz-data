@@ -45,7 +45,9 @@
     "Ussene",
     "Uvaldo",
     "Uwe",
-    "Uxuma"
+    "Uxuma",
+    "Uamusse",
+    "Uanela"
   ],
   "País": [
     "Ucrânia",
@@ -71,7 +73,9 @@
     "Uruguaiana",
     "Ushuaia",
     "Utrecht",
-    "Ur"
+    "Ur",
+    "Uíge",
+    "Umhlanga"
   ],
   "Cor": [
     "Uísque",
@@ -79,7 +83,6 @@
     "Ultramar",
     "Umbar",
     "Umbra",
-    "Unicórnio",
     "Urucum",
     "Ururuca",
     "Uva",
@@ -90,7 +93,6 @@
     "Uacari",
     "Uirapuru",
     "Unau",
-    "Unicórnio",
     "Urial",
     "Urso",
     "Urso-pardo",
@@ -98,7 +100,9 @@
     "Urubu",
     "Urubu-rei",
     "Uruçu",
-    "Urutu"
+    "Urutu",
+    "Uria",
+    "Urso-preto"
   ],
   "Alimento": [
     "Uchi",
@@ -111,7 +115,8 @@
     "Urucum",
     "Uva",
     "Uva-passa",
-    "Uvalha"
+    "Uvalha",
+    "Uvas"
   ],
   "Objeto": [
     "Umidificador",
@@ -147,7 +152,8 @@
     "Uplander",
     "Urban Cruiser",
     "Urus",
-    "Urvan"
+    "Urvan",
+    "UAZ"
   ],
   "Cantor": [
     "U2",
@@ -159,7 +165,10 @@
     "Usher",
     "Ute Lemper",
     "Uncle Waffles",
-    "Ubakka"
+    "Ubakka",
+    "Umberto Tozzi",
+    "Uriah Heep",
+    "Usher Raymond"
   ],
   "Marca": [
     "Uber",
@@ -171,7 +180,9 @@
     "Uniroyal",
     "United Airlines",
     "Universal",
-    "Uny"
+    "Uny",
+    "Uber Eats",
+    "Unitel"
   ],
   "Filme": [
     "Ultimato",
@@ -186,13 +197,21 @@
     "Up in the Air",
     "Us",
     "Um Príncipe em Nova Iorque",
-    "Up - Altamente"
+    "Up - Altamente",
+    "Uma Babá Quase Perfeita",
+    "Um Amor para Recordar",
+    "Uma Noite no Museu",
+    "Uma Prova de Amor",
+    "Um Dia Perfeito",
+    "Um Lugar Silencioso",
+    "Um Sonho Possível",
+    "Universal Soldier",
+    "Up - Altas Aventuras"
   ],
   "Ator": [
     "Ulrich Mühe",
     "Uma Thurman",
     "Umberto Orsini",
-    "Umberto Tozzi",
     "Ursula Andress",
     "Uta Hagen",
     "Uzo Aduba"
@@ -204,7 +223,8 @@
     "Um Lugar ao Sol",
     "Um Só Coração",
     "Uma Rosa com Amor",
-    "Ut"
+    "Ut",
+    "Usurpadora"
   ],
   "Personagem": [
     "Uchiha Sasuke",
@@ -216,7 +236,8 @@
     "Urubu",
     "Usopp",
     "Ultron",
-    "Ursinho Pooh"
+    "Ursinho Pooh",
+    "Usagi"
   ],
   "Capital": [
     "Uagadugu",
@@ -235,13 +256,14 @@
     "Unforgettable",
     "Use Somebody",
     "Unavailable",
-    "Uptown Funk"
+    "Uptown Funk",
+    "Uma Casa Portuguesa",
+    "Under the Sea"
   ],
   "Roupa": [
     "Ulster",
     "Undershirt",
     "Underwear",
-    "Unhas decoradas",
     "Uniform",
     "Uniforme",
     "Unitard",
@@ -257,7 +279,6 @@
     "Uréter",
     "Uretra",
     "Útero",
-    "Uureter",
     "Úvula",
     "Umbigo"
   ],

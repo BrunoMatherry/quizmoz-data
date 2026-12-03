@@ -51,7 +51,14 @@
     "Buana",
     "Bucha",
     "Barnabé",
-    "Boaz"
+    "Boaz",
+    "Bacar",
+    "Benigna",
+    "Bernardino",
+    "Bertina",
+    "Boaventura",
+    "Brás",
+    "Bryan"
   ],
   "País": [
     "Bahamas",
@@ -75,7 +82,9 @@
     "Barém",
     "Belarus",
     "Birmânia",
-    "Botswana"
+    "Botswana",
+    "Bermudas",
+    "Burquina Faso"
   ],
   "Cidade": [
     "Bahia",
@@ -115,7 +124,40 @@
     "Babilónia",
     "Betel",
     "Berseba",
-    "Betsaida"
+    "Betsaida",
+    "Bagdade",
+    "Bahir Dar",
+    "Bamenda",
+    "Bangalore",
+    "Bangassou",
+    "Banjul",
+    "Barreiro",
+    "Barué",
+    "Basileia",
+    "Bassorá",
+    "Bata",
+    "Beirute",
+    "Beitbridge",
+    "Beja",
+    "Belfast",
+    "Benghazi",
+    "Benin City",
+    "Benoni",
+    "Berna",
+    "Bilbau",
+    "Bindura",
+    "Bizerta",
+    "Boa Vista",
+    "Bobo-Dioulasso",
+    "Boksburg",
+    "Bolonha",
+    "Bordéus",
+    "Bragança",
+    "Brisbane",
+    "Bukavu",
+    "Bunhiça",
+    "Busan",
+    "Butare"
   ],
   "Cor": [
     "Baía",
@@ -133,7 +175,14 @@
     "Brique",
     "Bronze",
     "Burgundy",
-    "Bordeaux"
+    "Bordeaux",
+    "Bege-claro",
+    "Bege-escuro",
+    "Beringela",
+    "Branco-gelo",
+    "Branco-neve",
+    "Branco-pérola",
+    "Branco-sujo"
   ],
   "Animal": [
     "Babuíno",
@@ -154,7 +203,22 @@
     "Búfalo-africano",
     "Burro",
     "Bútio",
-    "Bezerro"
+    "Bezerro",
+    "Bagre",
+    "Baiacu",
+    "Barbo",
+    "Barracuda",
+    "Berbigão",
+    "Besouro-rinoceronte",
+    "Bicho-pau",
+    "Bisonte",
+    "Boa",
+    "Bode-montês",
+    "Bonobo",
+    "Borrego",
+    "Búfalo-do-cabo",
+    "Burrico",
+    "Búzio"
   ],
   "Alimento": [
     "Bacalhau",
@@ -183,7 +247,28 @@
     "Beringela",
     "Bifana",
     "Bolacha",
-    "Bolo de chocolate"
+    "Bolo de chocolate",
+    "Bacalhau à Brás",
+    "Bacalhau com natas",
+    "Badjias",
+    "Bagaço",
+    "Banana-pão",
+    "Batata assada",
+    "Batatas fritas",
+    "Bebida",
+    "Bifes",
+    "Bolachas",
+    "Bola de Berlim",
+    "Bolinho de bacalhau",
+    "Bolinhos",
+    "Bolo de aniversário",
+    "Bolo de arroz",
+    "Bolo de cenoura",
+    "Bolo de laranja",
+    "Bolo de milho",
+    "Bolo-rei",
+    "Broa de milho",
+    "Bróculos"
   ],
   "Objeto": [
     "Bacia",
@@ -217,7 +302,28 @@
     "Boneca",
     "Boneco",
     "Borrifador",
-    "Berço"
+    "Berço",
+    "Balaio",
+    "Balanço",
+    "Barco",
+    "Barraca",
+    "Basculante",
+    "Batedeira",
+    "Batom",
+    "Bengaleiro",
+    "Berbequim",
+    "Berlinde",
+    "Biberão",
+    "Bíblia",
+    "Bilhete",
+    "Biombo",
+    "Bloco",
+    "Bloco de notas",
+    "Boia",
+    "Bomba",
+    "Botija",
+    "Braçadeira",
+    "Buzina"
   ],
   "Profissão": [
     "Bailarino",
@@ -243,7 +349,21 @@
     "Bordadeira",
     "Barqueiro",
     "Biomecânico",
-    "Bloguista"
+    "Bloguista",
+    "Babysitter",
+    "Bagageiro",
+    "Bailarina",
+    "Barbeira",
+    "Barraqueiro",
+    "Bate-chapas",
+    "Bedel",
+    "Bióloga",
+    "Boleiro",
+    "Bombeira",
+    "Bombista",
+    "Bordador",
+    "Britador",
+    "Burocrata"
   ],
   "Carro": [
     "Baleno",
@@ -264,7 +384,10 @@
     "Belta",
     "Bluebird",
     "Bolero",
-    "BT-50"
+    "BT-50",
+    "Bantam",
+    "Beetle",
+    "Bongo"
   ],
   "Cantor": [
     "Banda Eva",
@@ -302,7 +425,24 @@
     "Boy Teddy",
     "Bander",
     "Black Vision",
-    "Bebo Clone"
+    "Bebo Clone",
+    "Baby Keem",
+    "Backstreet Boys",
+    "Banda Calypso",
+    "B.B. King",
+    "Bebe Rexha",
+    "Bee Gees",
+    "Bell Biv DeVoe",
+    "Ben E. King",
+    "Benson Boone",
+    "Biggie",
+    "Blackpink",
+    "Bob Dylan",
+    "Bon Jovi",
+    "Boyz II Men",
+    "Bruno Pernadas",
+    "Bryson Tiller",
+    "BTS"
   ],
   "Marca": [
     "Balenciaga",
@@ -322,7 +462,24 @@
     "Bridgestone",
     "Bulgari",
     "Burberry",
-    "Burger King"
+    "Burger King",
+    "Banco Económico",
+    "Banco Único",
+    "Barbie",
+    "Beats",
+    "Ben-u-ron",
+    "Bic",
+    "Black+Decker",
+    "Black Label",
+    "Blue Band",
+    "Bobcat",
+    "Bolt",
+    "Booking",
+    "Boomplay",
+    "Bose",
+    "Bounty",
+    "BP",
+    "Brufen"
   ],
   "Filme": [
     "Bacurau",
@@ -342,7 +499,15 @@
     "Bad Boys",
     "Bambi",
     "Black Panther",
-    "Branca de Neve"
+    "Branca de Neve",
+    "Barbie e as Doze Princesas",
+    "Beasts of No Nation",
+    "Beetlejuice",
+    "Besouro Azul",
+    "Black Widow",
+    "Bolt",
+    "Brave",
+    "Bruce Todo-Poderoso"
   ],
   "Ator": [
     "Ben Affleck",
@@ -357,7 +522,28 @@
     "Bruce Lee",
     "Bruce Willis",
     "Bruna Marquezine",
-    "Bryan Cranston"
+    "Bryan Cranston",
+    "Barbara Paz",
+    "Barry Keoghan",
+    "Ben Kingsley",
+    "Ben Whishaw",
+    "Beren Saat",
+    "Betty Faria",
+    "Billie Piper",
+    "Bill Nighy",
+    "Billy Bob Thornton",
+    "Bimbo Ademoye",
+    "Blake Lively",
+    "Bob Odenkirk",
+    "Boyd Holbrook",
+    "Brendan Fraser",
+    "Brenda Song",
+    "Bruno Gagliasso",
+    "Bruno Mazzeo",
+    "Bryce Dallas Howard",
+    "Burak Özçivit",
+    "Burt Lancaster",
+    "Burt Reynolds"
   ],
   "Novela": [
     "Baila Comigo",
@@ -372,7 +558,9 @@
     "Bicho do Mato",
     "Bom Sucesso",
     "Brega e Chique",
-    "Betty, a Feia"
+    "Betty, a Feia",
+    "Babilônia",
+    "Barriga de Aluguel"
   ],
   "Personagem": [
     "Bambi",
@@ -401,7 +589,16 @@
     "Bom Samaritano",
     "Barrabás",
     "Bartimeu",
-    "Boaz"
+    "Boaz",
+    "Barney",
+    "Bart",
+    "Betty Boop",
+    "Blanka",
+    "Bob o Construtor",
+    "Bolt",
+    "Brain",
+    "Bumblebee",
+    "Buzz"
   ],
   "Capital": [
     "Bagdade",
@@ -433,7 +630,8 @@
     "Bloemfontein",
     "Brazzaville",
     "Bucareste",
-    "Budapeste"
+    "Budapeste",
+    "Bagdá"
   ],
   "Música": [
     "Baby One More Time",
@@ -456,7 +654,12 @@
     "By the Way",
     "Baby",
     "Believe",
-    "Buffalo Soldier"
+    "Buffalo Soldier",
+    "Bailando",
+    "Bare Necessities",
+    "Beauty and a Beat",
+    "Beauty and the Beast",
+    "Bo Tem Mel"
   ],
   "Roupa": [
     "Babadinho",
@@ -476,7 +679,14 @@
     "Burca",
     "Burel",
     "Bermudas",
-    "Botas"
+    "Botas",
+    "Babygrow",
+    "Batina",
+    "Blusão",
+    "Bolero",
+    "Boxers",
+    "Burkini",
+    "Bustiê"
   ],
   "Parte do Corpo": [
     "Bacia",
@@ -511,6 +721,10 @@
     "Buzina",
     "Buzuki",
     "Batuque",
-    "Bombo"
+    "Bombo",
+    "Balafom",
+    "Bombardino",
+    "Bongos",
+    "Búzio"
   ]
 }

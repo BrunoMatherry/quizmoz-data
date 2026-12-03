@@ -39,7 +39,8 @@
     "Quénia",
     "Quirguistão",
     "Quiribati",
-    "Quirguízia"
+    "Quirguízia",
+    "Quirguizistão"
   ],
   "Cidade": [
     "Qom",
@@ -57,17 +58,15 @@
     "Quincy",
     "Quissico",
     "Quito",
-    "Quixeramobim"
+    "Quixeramobim",
+    "Quioto",
+    "Quissanga"
   ],
   "Cor": [
-    "Quaresma",
     "Quartzo",
     "Quente",
     "Quermes",
-    "Químico",
-    "Quinacridona",
-    "Quinze",
-    "Quitosana"
+    "Quinacridona"
   ],
   "Animal": [
     "Quagga",
@@ -93,7 +92,11 @@
     "Quiche",
     "Quindim",
     "Quinoa",
-    "Quitute"
+    "Quitute",
+    "Queijadas",
+    "Queijo da serra",
+    "Queijo fresco",
+    "Quivi"
   ],
   "Objeto": [
     "Quadriciclo",
@@ -110,7 +113,8 @@
     "Quadro negro",
     "Quebra-cabeças",
     "Queijeira",
-    "Quilha"
+    "Quilha",
+    "Quadro branco"
   ],
   "Profissão": [
     "Quartel-mestre",
@@ -125,7 +129,8 @@
     "Quitandeiro",
     "Quiosqueiro",
     "Quinteiro",
-    "Quiromante"
+    "Quiromante",
+    "Quitandeira"
   ],
   "Carro": [
     "Q3",
@@ -146,7 +151,10 @@
     "Quiet Riot",
     "Quim Barreiros",
     "Quincy",
-    "Quincy Jones"
+    "Quincy Jones",
+    "Quarteto em Cy",
+    "Quavo",
+    "Quinn XCII"
   ],
   "Marca": [
     "Qantas",
@@ -176,9 +184,7 @@
     "Quara",
     "Queen Latifah",
     "Quentin Tarantino",
-    "Quim Barreiros",
     "Quim Gutierrez",
-    "Quincy Jones",
     "Quinn Cummings",
     "Quinn Shephard"
   ],
@@ -186,11 +192,12 @@
     "Quando Me Lembro",
     "Quatro por Quatro",
     "Quem é Você",
-    "Quem é Você?",
     "Querida Mãe",
     "Queridas Feras",
     "Quinze Anos",
-    "Quanto Mais Vida, Melhor"
+    "Quanto Mais Vida, Melhor",
+    "Quem Vai Ficar com Mário",
+    "Que Rei Sou Eu"
   ],
   "Personagem": [
     "Quasimodo",
@@ -210,7 +217,9 @@
     "Quirguiz",
     "Quito",
     "Quieve",
-    "Quixinau"
+    "Quixinau",
+    "Quigali",
+    "Quinxassa"
   ],
   "Música": [
     "Quando a Chuva Passar",
@@ -226,10 +235,7 @@
   "Roupa": [
     "Quarter zip",
     "Quebra-vento",
-    "Quente casaco",
-    "Quentinha",
     "Quepe",
-    "Quico",
     "Quilted jacket",
     "Quimono"
   ],
@@ -237,10 +243,8 @@
     "Quadril",
     "Queixada",
     "Queixo",
-    "Quelato",
     "Queratina",
     "Quiasma óptico",
-    "Quimo",
     "Quinto dedo"
   ],
   "Instrumento": [
@@ -253,6 +257,7 @@
     "Quinticlave",
     "Quintofone",
     "Quinton",
-    "Quissanje"
+    "Quissanje",
+    "Quissange"
   ]
 }

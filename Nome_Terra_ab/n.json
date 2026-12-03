@@ -68,7 +68,13 @@
     "Ntsako",
     "Nyeleti",
     "Natanael",
-    "Naftali"
+    "Naftali",
+    "Nanda",
+    "Nelma",
+    "Nely",
+    "Nevio",
+    "Nilsa",
+    "Nina"
   ],
   "País": [
     "Namíbia",
@@ -79,7 +85,9 @@
     "Nigéria",
     "Noruega",
     "Nova Zelândia",
-    "Niue"
+    "Niue",
+    "Niassalândia",
+    "Nova Caledónia"
   ],
   "Cidade": [
     "N'Djamena",
@@ -114,7 +122,18 @@
     "Nicoadala",
     "Nova Mambone",
     "Nínive",
-    "Naim"
+    "Naim",
+    "Nacala-a-Velha",
+    "Nacarôa",
+    "Namacurra",
+    "Namibe",
+    "Namuno",
+    "Ndola",
+    "Newcastle",
+    "Ngaoundéré",
+    "N'gauma",
+    "Nipepe",
+    "Nyala"
   ],
   "Cor": [
     "Nácar",
@@ -139,7 +158,9 @@
     "Nhandu",
     "Niala",
     "Noitibó",
-    "Nutria"
+    "Nutria",
+    "Nhacoso",
+    "Nhala"
   ],
   "Alimento": [
     "Nabo",
@@ -156,7 +177,11 @@
     "Nuggets",
     "Nutella",
     "Natas",
-    "Nhemba"
+    "Nhemba",
+    "Nabiça",
+    "Nêsperas",
+    "Noz de caju",
+    "Noz-moscada"
   ],
   "Objeto": [
     "Narguilé",
@@ -170,7 +195,8 @@
     "Notebook",
     "Novelo",
     "Nuvem",
-    "Nota"
+    "Nota",
+    "Naveta"
   ],
   "Profissão": [
     "Nadador",
@@ -208,7 +234,8 @@
     "Novo Uno",
     "NX",
     "Noah",
-    "NP200"
+    "NP200",
+    "NP300"
   ],
   "Cantor": [
     "Nancy Sinatra",
@@ -247,7 +274,21 @@
     "NGA",
     "Noite e Dia",
     "Nagrelha",
-    "Neide Sofia"
+    "Neide Sofia",
+    "Naiara Azevedo",
+    "Nas",
+    "Natalia Lafourcade",
+    "Natiruts",
+    "Naughty by Nature",
+    "Nego do Borel",
+    "Nelly",
+    "Nicky Jam",
+    "Ninho",
+    "Niska",
+    "Noel Gallagher",
+    "Notorious B.I.G.",
+    "N.W.A",
+    "NX Zero"
   ],
   "Marca": [
     "Nescafe",
@@ -264,7 +305,10 @@
     "Nokia",
     "Novartis",
     "Nando's",
-    "Nido"
+    "Nido",
+    "Nedbank",
+    "Nocal",
+    "Nutella"
   ],
   "Filme": [
     "Napoleon",
@@ -279,10 +323,18 @@
     "Nosferatu",
     "Notebook",
     "Notting Hill",
-    "Nove Rainhas"
+    "Nove Rainhas",
+    "Nada a Perder",
+    "Não Olhe para Cima",
+    "Narnia",
+    "Nasce Uma Estrela",
+    "Nebraska",
+    "Njinga",
+    "Noite no Museu",
+    "Noivo Neurótico",
+    "Nós"
   ],
   "Ator": [
-    "Naomi Campbell",
     "Naomi Watts",
     "Natalie Portman",
     "Natalie Wood",
@@ -292,7 +344,21 @@
     "Nicole Kidman",
     "Noah Centineo",
     "Norman Reedus",
-    "Nicolau Breyner"
+    "Nicolau Breyner",
+    "Nadia Buari",
+    "Naomie Harris",
+    "Naseeruddin Shah",
+    "Nathalia Timberg",
+    "Neil Patrick Harris",
+    "Neve Campbell",
+    "Ngozi Ezeonu",
+    "Nicette Bruno",
+    "Nicholas Hoult",
+    "Nick Nolte",
+    "Nikolaj Coster-Waldau",
+    "Nkem Owoh",
+    "Nse Ikpe-Etim",
+    "Nuno Lopes"
   ],
   "Novela": [
     "Nativa",
@@ -303,7 +369,8 @@
     "Nó Cego",
     "Nosso Filhos",
     "Novo Mundo",
-    "Nazaré"
+    "Nazaré",
+    "Nos Tempos do Imperador"
   ],
   "Personagem": [
     "Nala",
@@ -318,7 +385,10 @@
     "Noddy",
     "Noé",
     "Nicodemos",
-    "Noemi"
+    "Noemi",
+    "Nanny McPhee",
+    "Nick Wilde",
+    "Nobita"
   ],
   "Capital": [
     "N'Djamena",
@@ -335,7 +405,10 @@
     "Nampula",
     "Naypyidaw",
     "Ngerulmud",
-    "Nuaquechote"
+    "Nuaquechote",
+    "Naipidó",
+    "Nova Délhi",
+    "Nuakchott"
   ],
   "Música": [
     "Não Deixe o Samba Morrer",
@@ -350,15 +423,12 @@
     "Nothing Else Matters",
     "November Rain",
     "Numb",
-    "Nwahulwana"
+    "Nwahulwana",
+    "Nkosi Sikelel' iAfrika",
+    "Noite Feliz"
   ],
   "Roupa": [
-    "Napa",
     "Négligé",
-    "Nicho",
-    "Nó",
-    "Nuvem",
-    "Nylon",
     "Nylon jacket",
     "Nylon jaqueta"
   ],
@@ -371,7 +441,10 @@
     "Nervo óptico",
     "Neurônio",
     "Nódulo",
-    "Nuca"
+    "Nuca",
+    "Nádegas",
+    "Narinas",
+    "Neurónios"
   ],
   "Instrumento": [
     "Nadaswaram",
