@@ -68,7 +68,11 @@
     "Roland",
     "Rosária",
     "Rosemary",
-    "Rosita"
+    "Rosita",
+    "Raí",
+    "Ravi",
+    "Renan",
+    "Ryan"
   ],
   "País": [
     "Reino Unido",
@@ -116,7 +120,26 @@
     "Richards Bay",
     "Roodepoort",
     "Rundu",
-    "Rustenburg"
+    "Rustenburg",
+    "Ramiros",
+    "Rangel",
+    "Ringoma",
+    "Rito",
+    "Rivungo",
+    "Rocha Pinto",
+    "Rabil",
+    "Rabo de Peixe",
+    "Redondo",
+    "Registro",
+    "Reguengos de Monsaraz",
+    "Resende",
+    "Ribeira Brava",
+    "Ribeira da Barca",
+    "Ribeira de Pena",
+    "Riboque",
+    "Rio Maior",
+    "Rio Verde",
+    "Rondonópolis"
   ],
   "Cor": [
     "Ribeira",
@@ -157,7 +180,14 @@
     "Rã-touro",
     "Rinoceronte-branco",
     "Rinoceronte-negro",
-    "Rola"
+    "Rola",
+    "Rabo-espinhoso-de-böhm",
+    "Rabo-espinhoso-de-cassin",
+    "Republicano-comum",
+    "Rola-canela",
+    "Rolieiro-europeu",
+    "Rouxinol-grande-dos-caniços",
+    "Rabo-de-palha"
   ],
   "Alimento": [
     "Rabada",
@@ -186,7 +216,13 @@
     "Rojões",
     "Rosbife",
     "Rosquilhas",
-    "Rum"
+    "Rum",
+    "Rabanadas",
+    "Rancho",
+    "Rapadura",
+    "Regueifa",
+    "Rubacão",
+    "Romeu e Julieta"
   ],
   "Objeto": [
     "Rádio",
@@ -222,7 +258,9 @@
     "Rolo da massa",
     "Rosário",
     "Rotulador",
-    "Roupeiro"
+    "Roupeiro",
+    "Rede de dormir",
+    "Regador"
   ],
   "Profissão": [
     "Radialista",
@@ -246,7 +284,8 @@
     "Reciclador",
     "Reformado",
     "Reparador",
-    "Representante"
+    "Representante",
+    "Roboteiro"
   ],
   "Carro": [
     "R8",
@@ -324,7 +363,30 @@
     "Rudimental",
     "Rufus Thomas",
     "Run-D.M.C.",
-    "Ruth Brown"
+    "Ruth Brown",
+    "Raúl Indipwo",
+    "Rádio Macau",
+    "Raimundos",
+    "Ramiro Mendes",
+    "Raquel Tavares",
+    "Rashid",
+    "Resistência",
+    "Restart",
+    "Ricardo Ribeiro",
+    "Richie Campbell",
+    "Roberta Sá",
+    "Roberto Leal",
+    "Rodrigo Amarante",
+    "Rodrigo Costa Félix",
+    "Rodrigo Leão",
+    "Rolando Semedo",
+    "Romana",
+    "Rosinha",
+    "Rouge",
+    "RPM",
+    "Rubel",
+    "Rui Reininho",
+    "Ruth Marlene"
   ],
   "Marca": [
     "Radox",
@@ -348,7 +410,20 @@
     "Royco",
     "Rama",
     "Redmi",
-    "Robbialac"
+    "Robbialac",
+    "Refriango",
+    "Rádio Moçambique",
+    "Raiz Editora",
+    "Raízen",
+    "RedeTV",
+    "Relógio d'Água",
+    "Renner",
+    "Renova",
+    "Reserva",
+    "Ricardo Eletro",
+    "RTP",
+    "Record",
+    "Riachuelo"
   ],
   "Filme": [
     "Rain Man",
@@ -375,7 +450,11 @@
     "Robin Hood",
     "RoboCop",
     "Rocketman",
-    "Rush"
+    "Rush",
+    "Rainha Santa",
+    "Recordações da Casa Amarela",
+    "Rio 40 Graus",
+    "Rio Zona Norte"
   ],
   "Ator": [
     "Rachel McAdams",
@@ -433,7 +512,29 @@
     "Rui Mendes",
     "Rutger Hauer",
     "Ruth Negga",
-    "Ryan Phillippe"
+    "Ryan Phillippe",
+    "Renata Torres",
+    "Rafael Morais",
+    "Rafael Vitti",
+    "Ratinho",
+    "Raul Gil",
+    "Renata Vasconcellos",
+    "Renato Godinho",
+    "Ricardo Araújo Pereira",
+    "Ricardo Carriço",
+    "Ricardo Pereira",
+    "Rita Pereira",
+    "Rita Salema",
+    "Rodrigo Faro",
+    "Rodrigo Hilbert",
+    "Rogéria",
+    "Rômulo Estrela",
+    "Ronald Golias",
+    "Rui Luís Brás",
+    "Rui Porto Nunes",
+    "Rui Santos",
+    "Rui Unas",
+    "Ruth de Souza"
   ],
   "Novela": [
     "Rainha da Sucata",
@@ -448,7 +549,15 @@
     "Rosalinda",
     "Rubi",
     "Remédio Santo",
-    "Rosa Fogo"
+    "Rosa Fogo",
+    "Rainha das Flores",
+    "Rebeldes",
+    "Redenção",
+    "Resistirei",
+    "Ricardina e Marta",
+    "Rock Story",
+    "Roseira Brava",
+    "Rua das Flores"
   ],
   "Personagem": [
     "Raiden",
@@ -488,7 +597,10 @@
     "Rodolfo",
     "Roger Rabbit",
     "Ron Weasley",
-    "Rudolph"
+    "Rudolph",
+    "Roldão",
+    "Rolo",
+    "Roque Santeiro"
   ],
   "Capital": [
     "Rabat",
@@ -499,7 +611,8 @@
     "Riade",
     "Riga",
     "Roma",
-    "Roseau"
+    "Roseau",
+    "Ribeira Brava"
   ],
   "Música": [
     "Radio Ga Ga",
@@ -519,7 +632,8 @@
     "Romaria",
     "Roxanne",
     "Runaway",
-    "Rockabye"
+    "Rockabye",
+    "Rebita"
   ],
   "Roupa": [
     "Raglan",
@@ -559,6 +673,7 @@
     "Rondador",
     "Rote",
     "Ruan",
-    "Realejo"
+    "Realejo",
+    "Repique"
   ]
 }

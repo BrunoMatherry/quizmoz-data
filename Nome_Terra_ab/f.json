@@ -57,7 +57,10 @@
     "Felício",
     "Flávio",
     "Florência",
-    "Florentino"
+    "Florentino",
+    "Fatoumata",
+    "Felizardo",
+    "Feta"
   ],
   "País": [
     "Federação Russa",
@@ -88,7 +91,24 @@
     "Filipos",
     "Fafe",
     "Franceville",
-    "Funhalouro"
+    "Funhalouro",
+    "Funda",
+    "Futungo de Belas",
+    "Famalicão",
+    "Farim",
+    "Felgueiras",
+    "Fernando de Noronha",
+    "Ferreira do Alentejo",
+    "Ferreira do Zêzere",
+    "Figueira de Castelo Rodrigo",
+    "Figueiró dos Vinhos",
+    "Floriano",
+    "Fogo",
+    "Fornos de Algodres",
+    "Franca",
+    "Fulacunda",
+    "Fundão",
+    "Furnas"
   ],
   "Cor": [
     "Fandango",
@@ -123,7 +143,15 @@
     "Falcão-peregrino",
     "Flamingo-rosa",
     "Francolim",
-    "Frango"
+    "Frango",
+    "Felosa-dos-juncos",
+    "Felosa-musical",
+    "Francolim-da-montanha",
+    "Francolim-de-riscas-cinzentas",
+    "Fuinha-de-cauda-preta",
+    "Fuselo",
+    "Falaropo",
+    "Foca-monge"
   ],
   "Alimento": [
     "Falafel",
@@ -176,7 +204,32 @@
     "Fricassé",
     "Fruta",
     "Frutos secos",
-    "Fubá"
+    "Fubá",
+    "Feijão com óleo de palma",
+    "Feijão de óleo de palma",
+    "Feijão macoba",
+    "Fuba de bombó",
+    "Fumbua",
+    "Funge",
+    "Funge de bombó",
+    "Funge de mandioca",
+    "Funge de milho",
+    "Funje",
+    "Funji",
+    "Funji de bombó",
+    "Favas com chouriço",
+    "Feijão tropeiro",
+    "Feijoada à transmontana",
+    "Feijoada completa",
+    "Fidjós",
+    "Filhó",
+    "Filhós",
+    "Fios de ovos",
+    "Fogaça da Feira",
+    "Francesinha",
+    "Frango à passarinho",
+    "Frango com molho de café",
+    "Frango na púcara"
   ],
   "Objeto": [
     "Faca",
@@ -215,7 +268,8 @@
     "Forno",
     "Fósforos",
     "Fotografia",
-    "Fralda"
+    "Fralda",
+    "Fogão a lenha"
   ],
   "Profissão": [
     "Farmacêutico",
@@ -252,7 +306,8 @@
     "Fogueiro",
     "Formador",
     "Fotógrafa",
-    "Funcionário público"
+    "Funcionário público",
+    "Flanelinha"
   ],
   "Carro": [
     "F-150",
@@ -277,7 +332,9 @@
     "Foton",
     "Fuso",
     "FAW",
-    "Fusca"
+    "Fusca",
+    "Fastback",
+    "Fox"
   ],
   "Cantor": [
     "Fafá de Belém",
@@ -319,7 +376,23 @@
     "Fiuk",
     "Florence Welch",
     "Flo Rida",
-    "Foo Fighters"
+    "Foo Fighters",
+    "Filipe Zau",
+    "Fly Skuad",
+    "Fantcha",
+    "FBC",
+    "Fernando Quejas",
+    "Ferro Gaita",
+    "Ferrugem",
+    "Filipe Ret",
+    "Filipe Santo",
+    "Finaçon",
+    "Flora Matos",
+    "Forfun",
+    "Francisco Xavier da Cruz",
+    "Francis Hime",
+    "Frejat",
+    "Fresno"
   ],
   "Marca": [
     "Faber-Castell",
@@ -341,7 +414,12 @@
     "FNB",
     "Fidelidade",
     "Fly Emirates",
-    "Fnac"
+    "Fnac",
+    "Fly Angola",
+    "Fast Shop",
+    "FC Porto",
+    "Fertagus",
+    "Friboi"
   ],
   "Filme": [
     "Fantasia",
@@ -367,7 +445,10 @@
     "Fúria",
     "Fúria de Titãs",
     "Fúria sobre Rodas",
-    "Furious 7"
+    "Furious 7",
+    "Fintar o Destino",
+    "Francisca",
+    "Frei Luís de Sousa"
   ],
   "Ator": [
     "Fábio Assunção",
@@ -387,7 +468,23 @@
     "Freddie Highmore",
     "Freddie Prinze Jr.",
     "Freida Pinto",
-    "Funke Akindele"
+    "Funke Akindele",
+    "Fredy Costa",
+    "Fabiana Karla",
+    "Fábio Porchat",
+    "Fátima Bernardes",
+    "Faustão",
+    "Felipe Camargo",
+    "Fernanda Lima",
+    "Fernanda Serrano",
+    "Fernanda Torres",
+    "Fernanda Vasconcellos",
+    "Fernando Luís",
+    "Fernando Mendes",
+    "Filomena Cautela",
+    "Fiuk",
+    "Flora Gomes",
+    "Francisco Cuoco"
   ],
   "Novela": [
     "Favorita",
@@ -400,7 +497,17 @@
     "Força de um Desejo",
     "Fuzuê",
     "Festa é Festa",
-    "Fatmagül"
+    "Fatmagül",
+    "Fala-me de Amor",
+    "Família É Tudo",
+    "Fascínios",
+    "Feitiço de Amor",
+    "Filha do Mar",
+    "Filhos do Vento",
+    "Final Feliz",
+    "Flor do Mar",
+    "Flor sem Tempo",
+    "Fúria de Viver"
   ],
   "Personagem": [
     "Fausto",
@@ -428,7 +535,11 @@
     "Flintstones",
     "Fofão",
     "Fred",
-    "Freddy Krueger"
+    "Freddy Krueger",
+    "Ferrabrás",
+    "Floquinho",
+    "Floripes",
+    "Franjinha"
   ],
   "Capital": [
     "Fagatogo",
@@ -438,7 +549,8 @@
     "Fort-de-France",
     "Freetown",
     "Funafuti",
-    "Funchal"
+    "Funchal",
+    "Farim"
   ],
   "Música": [
     "Faith",
@@ -455,7 +567,13 @@
     "Forget Me",
     "Free Fallin",
     "Futura",
-    "Fall"
+    "Fall",
+    "Fado",
+    "Fado Português",
+    "Forró",
+    "Frevo",
+    "Funaná",
+    "Funk Carioca"
   ],
   "Roupa": [
     "Farda",
@@ -497,6 +615,7 @@
     "Ferrinhos",
     "Flauta doce",
     "Flauta de Pã",
-    "Flauta transversal"
+    "Flauta transversal",
+    "Ferrinho"
   ]
 }

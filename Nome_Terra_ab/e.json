@@ -72,7 +72,29 @@
     "Emma",
     "Eric",
     "Erica",
-    "Estefânia"
+    "Estefânia",
+    "Edvaldo",
+    "Ekuikui",
+    "Ekumbi",
+    "Elavoko",
+    "Elizabeth",
+    "Epalanga",
+    "Esanjo",
+    "Essanju",
+    "Etuiene",
+    "Etuyene",
+    "Eyala",
+    "Eyulo",
+    "Eddy",
+    "Eduarda",
+    "Elaine",
+    "Eliane",
+    "Elida",
+    "Elísio",
+    "Eloá",
+    "Enzo",
+    "Esther",
+    "Ethan"
   ],
   "País": [
     "Egito",
@@ -120,7 +142,20 @@
     "Eráti",
     "Estoril",
     "Estremoz",
-    "Estugarda"
+    "Estugarda",
+    "Ebo",
+    "Ecunha",
+    "Egito Praia",
+    "Ekunha",
+    "Evale",
+    "Empada",
+    "Entroncamento",
+    "Ericeira",
+    "Espargos",
+    "Esposende",
+    "Estância",
+    "Estarreja",
+    "Eunápolis"
   ],
   "Cor": [
     "Ébano",
@@ -159,7 +194,9 @@
     "Embuá",
     "Emu",
     "Escorpião-negro",
-    "Esquilo-voador"
+    "Esquilo-voador",
+    "Estorninho-carunculado",
+    "Espadarte"
   ],
   "Alimento": [
     "Edamame",
@@ -188,7 +225,12 @@
     "Esparregado",
     "Espetadas",
     "Espinafres",
-    "Esturjão"
+    "Esturjão",
+    "Encharcada",
+    "Escondidinho",
+    "Esfiha",
+    "Espada com banana",
+    "Estufa de morcego"
   ],
   "Objeto": [
     "Eixo",
@@ -341,7 +383,21 @@
     "Ellie Goulding",
     "Eros Ramazzotti",
     "Estopa",
-    "Evanescence"
+    "Evanescence",
+    "Elias dya Kimuezo",
+    "Elizio",
+    "Eva Cruzeiro",
+    "Ebony",
+    "Eddy Fort Moda Grog",
+    "Edu Lobo",
+    "Emanuel",
+    "Engenheiros do Hawaii",
+    "É o Tchan",
+    "Erasmo Carlos",
+    "Eugénio Tavares",
+    "Eumir Deodato",
+    "Exaltasamba",
+    "Expensive Soul"
   ],
   "Marca": [
     "EA Sports",
@@ -364,7 +420,16 @@
     "Engen",
     "Econet",
     "EDM",
-    "Ethiopian Airlines"
+    "Ethiopian Airlines",
+    "EKA",
+    "Endiama",
+    "ENSA",
+    "EuroBic",
+    "EDP",
+    "Eisenbahn",
+    "Ellus",
+    "Enapor",
+    "Extra"
   ],
   "Filme": [
     "E o Vento Levou",
@@ -388,7 +453,10 @@
     "Esquadrão Suicida",
     "Eternos",
     "Eu, Robô",
-    "Everest"
+    "Everest",
+    "Edifício Master",
+    "Elis",
+    "Estômago"
   ],
   "Ator": [
     "Eddie Murphy",
@@ -415,7 +483,15 @@
     "Eric Bana",
     "Eric Dane",
     "Ewan McGregor",
-    "Ezra Miller"
+    "Ezra Miller",
+    "Érica Chissapa",
+    "Eric Santos",
+    "Ery Costa",
+    "Eliana",
+    "Elke Maravilha",
+    "Emílio Dantas",
+    "Eunice Muñoz",
+    "Eva Wilma"
   ],
   "Novela": [
     "Em Família",
@@ -431,7 +507,14 @@
     "Explode Coração",
     "Escrava Mãe",
     "Esmeralda",
-    "Esperança"
+    "Esperança",
+    "Elas por Elas",
+    "Escalada",
+    "Espelho d'Água",
+    "Espírito Indomável",
+    "Essas Mulheres",
+    "Êta Mundo Melhor",
+    "Eu Prometo"
   ],
   "Personagem": [
     "Edna Moda",
@@ -470,7 +553,8 @@
     "Erevan",
     "Esmeraldas",
     "Estocolmo",
-    "Escópia"
+    "Escópia",
+    "Espargos"
   ],
   "Música": [
     "Earth Song",
@@ -491,7 +575,9 @@
     "Essence",
     "Eduardo e Mônica",
     "Exagerado",
-    "Eye of the Tiger"
+    "Eye of the Tiger",
+    "Envolver",
+    "Esta É a Nossa Pátria Bem Amada"
   ],
   "Roupa": [
     "Echarpe",

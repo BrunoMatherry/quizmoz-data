@@ -53,7 +53,16 @@
     "Gamaliel",
     "Gelson",
     "Gil",
-    "Gizela"
+    "Gizela",
+    "Gimo",
+    "Ginga",
+    "Gael",
+    "Gardénia",
+    "Gilson",
+    "Giovana",
+    "Giovanna",
+    "Grace",
+    "Graziela"
   ],
   "País": [
     "Gabão",
@@ -112,7 +121,37 @@
     "Gondar",
     "Gondomar",
     "Govuro",
-    "Guro"
+    "Guro",
+    "Gabela",
+    "Galanga",
+    "Galangue",
+    "Gamba",
+    "Gambos",
+    "Ganda",
+    "Gangula",
+    "Golfe",
+    "Golungo Alto",
+    "Gombe",
+    "Gonguembo",
+    "Gungo",
+    "Gungue",
+    "Gabu",
+    "Galomaro",
+    "Garanhuns",
+    "Garibaldi",
+    "Góis",
+    "Gouveia",
+    "Governador Valadares",
+    "Gramado",
+    "Grândola",
+    "Gravatá",
+    "Gravataí",
+    "Guadalupe",
+    "Guarapari",
+    "Guarapuava",
+    "Guaratinguetá",
+    "Guarujá",
+    "Gurupi"
   ],
   "Cor": [
     "Garrafa",
@@ -164,7 +203,18 @@
     "Gongolo",
     "Gorila-das-montanhas",
     "Gralha",
-    "Guarda-rios"
+    "Guarda-rios",
+    "Garça-branca-grande",
+    "Garça-real-comum",
+    "Gato-bravo-de-patas-negras",
+    "Gavião-papa-lagartos",
+    "Geneta-angolana",
+    "Golfinho-comum-de-bico-curto",
+    "Golungo",
+    "Gunga",
+    "Galago",
+    "Galinhola",
+    "Gralha-azul"
   ],
   "Alimento": [
     "Galinha",
@@ -199,7 +249,19 @@
     "Goiabada",
     "Gomas",
     "Gordura",
-    "Grelos"
+    "Grelos",
+    "Galinha de cabidela",
+    "Gimboa",
+    "Ginguba",
+    "Ginguba torrada",
+    "Ginguinga",
+    "Gonguenha",
+    "Gabiroba",
+    "Galinhada",
+    "Ginjinha",
+    "Gravana",
+    "Graviola",
+    "Grogue"
   ],
   "Objeto": [
     "Gaiola",
@@ -327,7 +389,15 @@
     "Giorgia",
     "Gloria Groove",
     "Grupo Revelação",
-    "Gucci Mane"
+    "Gucci Mane",
+    "Gaby Monteiro",
+    "Gutto",
+    "Gapa",
+    "Gardénia Benrós",
+    "Geraldo Azevedo",
+    "Gilyto",
+    "Gisela João",
+    "GNR"
   ],
   "Marca": [
     "G-Star",
@@ -349,7 +419,19 @@
     "Game",
     "Gmail",
     "Glovo",
-    "Guinness"
+    "Guinness",
+    "Grupo Boavida",
+    "G1",
+    "Garoto",
+    "Globo",
+    "Globoplay",
+    "GNT",
+    "Gradiva",
+    "Grendene",
+    "Guaraná Antarctica",
+    "Guaraná Jesus",
+    "Gol",
+    "Granado"
   ],
   "Filme": [
     "Gato de Botas",
@@ -370,7 +452,9 @@
     "Gigantes de Aço",
     "Grand Torino",
     "Grinch",
-    "Guerra dos Mundos"
+    "Guerra dos Mundos",
+    "Gabriela",
+    "Gonzaga - De Pai pra Filho"
   ],
   "Ator": [
     "Gael García Bernal",
@@ -400,7 +484,17 @@
     "Gong Li",
     "Gregory Peck",
     "Gugu Mbatha-Raw",
-    "Guy Pearce"
+    "Guy Pearce",
+    "Gilmário Vemba",
+    "Gabriel Leone",
+    "Giovanna Lancellotti",
+    "Glória Menezes",
+    "Gonçalo Waddington",
+    "Grande Otelo",
+    "Grazi Massafera",
+    "Gregório Duvivier",
+    "Gugu Liberato",
+    "Guilherme Filipe"
   ],
   "Novela": [
     "Gabriela",
@@ -413,7 +507,9 @@
     "Globo de Ouro",
     "Gringa",
     "Guerra dos Sexos",
-    "Golpe de Sorte"
+    "Golpe de Sorte",
+    "Ganância",
+    "Garota do Momento"
   ],
   "Personagem": [
     "Gaguinho",
@@ -442,7 +538,10 @@
     "Gonzo",
     "Goofy",
     "Green Goblin",
-    "Gru"
+    "Gru",
+    "Gabriela",
+    "Galinha Pintadinha",
+    "Ganelão"
   ],
   "Capital": [
     "Gaborone",
@@ -452,7 +551,9 @@
     "Gitega",
     "Grand Turk",
     "Grozny",
-    "Guatemala"
+    "Guatemala",
+    "Gabú",
+    "Guadalupe"
   ],
   "Música": [
     "Gangsta's Paradise",
@@ -471,7 +572,13 @@
     "God's Plan",
     "Gasolina",
     "Gimme Gimme Gimme",
-    "Guantanamera"
+    "Guantanamera",
+    "Gaivota",
+    "Geni e o Zepelim",
+    "Geração Coca-Cola",
+    "Girl From Rio",
+    "Gita",
+    "Gumbé"
   ],
   "Roupa": [
     "Gabardina",
@@ -486,7 +593,8 @@
     "Gravata",
     "Guarda-pó",
     "Gabardine",
-    "Ganga"
+    "Ganga",
+    "Gravata borboleta"
   ],
   "Parte do Corpo": [
     "Gânglio",
@@ -517,6 +625,9 @@
     "Guitarra elétrica",
     "Guitarra baixo",
     "Guitarra clássica",
-    "Guitarrone"
+    "Guitarrone",
+    "Guitarra baiana",
+    "Guitarra portuguesa",
+    "Guitolão"
   ]
 }
