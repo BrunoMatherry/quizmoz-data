@@ -1,0 +1,246 @@
+{
+  "titulo": "Quiz África — História Geral da África",
+  "versao": "1.0.0",
+  "gerado": "2026-12-27",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn)",
+  "totalQuestions": 1684,
+  "totalLevels": 34,
+  "categories": [
+    {
+      "id": "AF01",
+      "folder": "Reinos_e_Imperios",
+      "name": "Reinos e Impérios",
+      "emoji": "👑",
+      "color": "#D84315",
+      "levels": 4,
+      "questionCount": 177,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Reinos_e_Imperios/Nivel_1.json",
+          "questionCount": 45
+        },
+        {
+          "nivel": 2,
+          "file": "Reinos_e_Imperios/Nivel_2.json",
+          "questionCount": 44
+        },
+        {
+          "nivel": 3,
+          "file": "Reinos_e_Imperios/Nivel_3.json",
+          "questionCount": 44
+        },
+        {
+          "nivel": 4,
+          "file": "Reinos_e_Imperios/Nivel_4.json",
+          "questionCount": 44
+        }
+      ]
+    },
+    {
+      "id": "AF02",
+      "folder": "Personalidades",
+      "name": "Personalidades",
+      "emoji": "🦁",
+      "color": "#6A1B9A",
+      "levels": 4,
+      "questionCount": 208,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Personalidades/Nivel_1.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 2,
+          "file": "Personalidades/Nivel_2.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 3,
+          "file": "Personalidades/Nivel_3.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 4,
+          "file": "Personalidades/Nivel_4.json",
+          "questionCount": 52
+        }
+      ]
+    },
+    {
+      "id": "AF03",
+      "folder": "Geografia_e_Arqueologia",
+      "name": "Geografia e Arqueologia",
+      "emoji": "🗺️",
+      "color": "#2E7D32",
+      "levels": 6,
+      "questionCount": 293,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Geografia_e_Arqueologia/Nivel_1.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 2,
+          "file": "Geografia_e_Arqueologia/Nivel_2.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 3,
+          "file": "Geografia_e_Arqueologia/Nivel_3.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 4,
+          "file": "Geografia_e_Arqueologia/Nivel_4.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 5,
+          "file": "Geografia_e_Arqueologia/Nivel_5.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 6,
+          "file": "Geografia_e_Arqueologia/Nivel_6.json",
+          "questionCount": 48
+        }
+      ]
+    },
+    {
+      "id": "AF04",
+      "folder": "Povos_Linguas_e_Cultura",
+      "name": "Povos, Línguas e Cultura",
+      "emoji": "🥁",
+      "color": "#00838F",
+      "levels": 8,
+      "questionCount": 389,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Povos_Linguas_e_Cultura/Nivel_1.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 2,
+          "file": "Povos_Linguas_e_Cultura/Nivel_2.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 3,
+          "file": "Povos_Linguas_e_Cultura/Nivel_3.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 4,
+          "file": "Povos_Linguas_e_Cultura/Nivel_4.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 5,
+          "file": "Povos_Linguas_e_Cultura/Nivel_5.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 6,
+          "file": "Povos_Linguas_e_Cultura/Nivel_6.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 7,
+          "file": "Povos_Linguas_e_Cultura/Nivel_7.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 8,
+          "file": "Povos_Linguas_e_Cultura/Nivel_8.json",
+          "questionCount": 48
+        }
+      ]
+    },
+    {
+      "id": "AF05",
+      "folder": "Comercio_Economia_e_Invencoes",
+      "name": "Comércio, Economia e Invenções",
+      "emoji": "⚖️",
+      "color": "#EF6C00",
+      "levels": 8,
+      "questionCount": 403,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_1.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 2,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_2.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 3,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_3.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 4,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Comercio_Economia_e_Invencoes/Nivel_8.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "AF06",
+      "folder": "Colonizacao_Resistencia_e_Independencias",
+      "name": "Colonização, Resistência e Independências",
+      "emoji": "✊",
+      "color": "#C62828",
+      "levels": 4,
+      "questionCount": 214,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Colonizacao_Resistencia_e_Independencias/Nivel_1.json",
+          "questionCount": 54
+        },
+        {
+          "nivel": 2,
+          "file": "Colonizacao_Resistencia_e_Independencias/Nivel_2.json",
+          "questionCount": 54
+        },
+        {
+          "nivel": 3,
+          "file": "Colonizacao_Resistencia_e_Independencias/Nivel_3.json",
+          "questionCount": 53
+        },
+        {
+          "nivel": 4,
+          "file": "Colonizacao_Resistencia_e_Independencias/Nivel_4.json",
+          "questionCount": 53
+        }
+      ]
+    }
+  ]
+}

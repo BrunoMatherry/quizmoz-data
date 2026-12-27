@@ -1,0 +1,146 @@
+{
+  "pais": "Guiné-Bissau",
+  "versao": "1.0.0",
+  "gerado": "2026-12-26",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn, IMG_IDn opcional)",
+  "totalQuestions": 250,
+  "totalLevels": 8,
+  "categories": [
+    {
+      "id": "GB01",
+      "folder": "GB_Geografia",
+      "name": "Geografia da Guiné-Bissau",
+      "emoji": "🗺️",
+      "color": "#2E7D32",
+      "levels": 1,
+      "questionCount": 51,
+      "novas_web": 24,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Geografia/Nivel_1.json",
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "GB02",
+      "folder": "GB_Historia",
+      "name": "História da Guiné-Bissau",
+      "emoji": "📜",
+      "color": "#8D6E63",
+      "levels": 1,
+      "questionCount": 37,
+      "novas_web": 15,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Historia/Nivel_1.json",
+          "questionCount": 37
+        }
+      ]
+    },
+    {
+      "id": "GB03",
+      "folder": "GB_Musica_e_Cultura",
+      "name": "Guiné-Bissau: Música e Cultura",
+      "emoji": "🎶",
+      "color": "#1565C0",
+      "levels": 1,
+      "questionCount": 39,
+      "novas_web": 15,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Musica_e_Cultura/Nivel_1.json",
+          "questionCount": 39
+        }
+      ]
+    },
+    {
+      "id": "GB04",
+      "folder": "GB_Literatura",
+      "name": "Literatura da Guiné-Bissau",
+      "emoji": "📚",
+      "color": "#6A1B9A",
+      "levels": 1,
+      "questionCount": 26,
+      "novas_web": 4,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Literatura/Nivel_1.json",
+          "questionCount": 26
+        }
+      ]
+    },
+    {
+      "id": "GB05",
+      "folder": "GB_Gastronomia",
+      "name": "Gastronomia da Guiné-Bissau",
+      "emoji": "🍲",
+      "color": "#EF6C00",
+      "levels": 1,
+      "questionCount": 20,
+      "novas_web": 18,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Gastronomia/Nivel_1.json",
+          "questionCount": 20
+        }
+      ]
+    },
+    {
+      "id": "GB06",
+      "folder": "GB_Fauna_e_Flora",
+      "name": "Fauna e Flora da Guiné-Bissau",
+      "emoji": "🦛",
+      "color": "#00897B",
+      "levels": 1,
+      "questionCount": 20,
+      "novas_web": 20,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Fauna_e_Flora/Nivel_1.json",
+          "questionCount": 20
+        }
+      ]
+    },
+    {
+      "id": "GB07",
+      "folder": "Lingua_e_Simbolos",
+      "name": "Língua e Símbolos da Guiné-Bissau",
+      "emoji": "🇬🇼",
+      "color": "#CE1126",
+      "levels": 1,
+      "questionCount": 31,
+      "novas_web": 13,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Lingua_e_Simbolos/Nivel_1.json",
+          "questionCount": 31
+        }
+      ]
+    },
+    {
+      "id": "GB08",
+      "folder": "GB_Economia_Sociedade_e_Desporto",
+      "name": "Guiné-Bissau: Economia, Sociedade e Desporto",
+      "emoji": "⚽",
+      "color": "#FCD116",
+      "levels": 1,
+      "questionCount": 26,
+      "novas_web": 14,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "GB_Economia_Sociedade_e_Desporto/Nivel_1.json",
+          "questionCount": 26
+        }
+      ]
+    }
+  ]
+}

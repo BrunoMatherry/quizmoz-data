@@ -1,0 +1,191 @@
+{
+  "disciplina": "Gramática da Língua Portuguesa",
+  "versao": "1.0.0",
+  "gerado": "2026-12-26",
+  "norma": "Português europeu (usado em África), sem perguntas dependentes do Acordo Ortográfico de 1990",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn)",
+  "totalQuestions": 623,
+  "totalLevels": 14,
+  "categories": [
+    {
+      "id": "GR01",
+      "folder": "Gramatica_Classes_de_Palavras",
+      "name": "Classes de Palavras",
+      "emoji": "🔤",
+      "color": "#1565C0",
+      "levels": 1,
+      "questionCount": 51,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Classes_de_Palavras/Nivel_1.json",
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "GR02",
+      "folder": "Gramatica_Nome_e_Adjectivo",
+      "name": "Nome e Adjectivo: género, número e grau",
+      "emoji": "🏷️",
+      "color": "#2E7D32",
+      "levels": 1,
+      "questionCount": 57,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Nome_e_Adjectivo/Nivel_1.json",
+          "questionCount": 57
+        }
+      ]
+    },
+    {
+      "id": "GR03",
+      "folder": "Gramatica_Pronomes",
+      "name": "Determinantes, Pronomes e Colocação Pronominal",
+      "emoji": "👥",
+      "color": "#6A1B9A",
+      "levels": 2,
+      "questionCount": 73,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Pronomes/Nivel_1.json",
+          "questionCount": 37
+        },
+        {
+          "nivel": 2,
+          "file": "Gramatica_Pronomes/Nivel_2.json",
+          "questionCount": 36
+        }
+      ]
+    },
+    {
+      "id": "GR04",
+      "folder": "Gramatica_Verbos",
+      "name": "Verbos",
+      "emoji": "🏃",
+      "color": "#C62828",
+      "levels": 2,
+      "questionCount": 82,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Verbos/Nivel_1.json",
+          "questionCount": 41
+        },
+        {
+          "nivel": 2,
+          "file": "Gramatica_Verbos/Nivel_2.json",
+          "questionCount": 41
+        }
+      ]
+    },
+    {
+      "id": "GR05",
+      "folder": "Gramatica_Concordancia",
+      "name": "Concordância Verbal e Nominal",
+      "emoji": "🤝",
+      "color": "#00838F",
+      "levels": 1,
+      "questionCount": 39,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Concordancia/Nivel_1.json",
+          "questionCount": 39
+        }
+      ]
+    },
+    {
+      "id": "GR06",
+      "folder": "Gramatica_Sintaxe",
+      "name": "Funções Sintácticas e Frase",
+      "emoji": "🧩",
+      "color": "#EF6C00",
+      "levels": 1,
+      "questionCount": 54,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Sintaxe/Nivel_1.json",
+          "questionCount": 54
+        }
+      ]
+    },
+    {
+      "id": "GR07",
+      "folder": "Gramatica_Ortografia_e_Pontuacao",
+      "name": "Acentuação, Sílabas, Pontuação e Contracções",
+      "emoji": "✍️",
+      "color": "#5D4037",
+      "levels": 2,
+      "questionCount": 100,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Ortografia_e_Pontuacao/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Gramatica_Ortografia_e_Pontuacao/Nivel_2.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "GR08",
+      "folder": "Gramatica_Lexico_e_Formacao",
+      "name": "Sinónimos, Antónimos e Formação de Palavras",
+      "emoji": "📚",
+      "color": "#283593",
+      "levels": 2,
+      "questionCount": 69,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Lexico_e_Formacao/Nivel_1.json",
+          "questionCount": 35
+        },
+        {
+          "nivel": 2,
+          "file": "Gramatica_Lexico_e_Formacao/Nivel_2.json",
+          "questionCount": 34
+        }
+      ]
+    },
+    {
+      "id": "GR09",
+      "folder": "Gramatica_Figuras_e_Discurso",
+      "name": "Figuras de Estilo e Discurso",
+      "emoji": "🎭",
+      "color": "#AD1457",
+      "levels": 1,
+      "questionCount": 50,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Figuras_e_Discurso/Nivel_1.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "GR10",
+      "folder": "Gramatica_Erros_Comuns",
+      "name": "Erros Comuns",
+      "emoji": "🚫",
+      "color": "#F9A825",
+      "levels": 1,
+      "questionCount": 48,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Gramatica_Erros_Comuns/Nivel_1.json",
+          "questionCount": 48
+        }
+      ]
+    }
+  ]
+}

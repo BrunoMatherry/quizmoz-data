@@ -1,0 +1,1501 @@
+{
+  "pais": "Angola",
+  "versao": "1.2.0",
+  "gerado": "2026-12-26",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn, IMG_IDn opcional)",
+  "totalQuestions": 11333,
+  "totalLevels": 231,
+  "categories": [
+    {
+      "id": "AO01",
+      "folder": "Angola_Cultura",
+      "name": "Angola: Cultura e Tradições",
+      "emoji": "🇦🇴",
+      "color": "#CC092F",
+      "levels": 3,
+      "questionCount": 114,
+      "novas_web": 105,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Cultura/Nivel_1.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Cultura/Nivel_2.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 3,
+          "file": "Angola_Cultura/Nivel_3.json",
+          "questionCount": 12
+        }
+      ]
+    },
+    {
+      "id": "AO02",
+      "folder": "Angola_Geografia",
+      "name": "Geografia de Angola",
+      "emoji": "🏞️",
+      "color": "#2E7D32",
+      "levels": 6,
+      "questionCount": 292,
+      "novas_web": 292,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Geografia/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Geografia/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Angola_Geografia/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Angola_Geografia/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Angola_Geografia/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Angola_Geografia/Nivel_6.json",
+          "questionCount": 42
+        }
+      ]
+    },
+    {
+      "id": "AO03",
+      "folder": "Angola_Historia_Cultural",
+      "name": "Angola: História Cultural",
+      "emoji": "👑",
+      "color": "#8D6E63",
+      "levels": 3,
+      "questionCount": 112,
+      "novas_web": 112,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Historia_Cultural/Nivel_1.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Historia_Cultural/Nivel_2.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 3,
+          "file": "Angola_Historia_Cultural/Nivel_3.json",
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "id": "AO04",
+      "folder": "Angola_Gastronomia",
+      "name": "Gastronomia Angolana",
+      "emoji": "🍲",
+      "color": "#FF7043",
+      "levels": 2,
+      "questionCount": 106,
+      "novas_web": 106,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Gastronomia/Nivel_1.json",
+          "questionCount": 53
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Gastronomia/Nivel_2.json",
+          "questionCount": 53
+        }
+      ]
+    },
+    {
+      "id": "AO05",
+      "folder": "Angola_Fauna_e_Flora",
+      "name": "Fauna e Flora de Angola",
+      "emoji": "🦌",
+      "color": "#558B2F",
+      "levels": 2,
+      "questionCount": 120,
+      "novas_web": 120,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Fauna_e_Flora/Nivel_1.json",
+          "questionCount": 60
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Fauna_e_Flora/Nivel_2.json",
+          "questionCount": 60
+        }
+      ]
+    },
+    {
+      "id": "AO06",
+      "folder": "Angola_Literatura",
+      "name": "Literatura Angolana",
+      "emoji": "✍️",
+      "color": "#5C6BC0",
+      "levels": 2,
+      "questionCount": 111,
+      "novas_web": 111,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Literatura/Nivel_1.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Literatura/Nivel_2.json",
+          "questionCount": 56
+        }
+      ]
+    },
+    {
+      "id": "AO07",
+      "folder": "Angola_Economia",
+      "name": "Economia e Dia-a-Dia",
+      "emoji": "💰",
+      "color": "#FFB300",
+      "levels": 3,
+      "questionCount": 111,
+      "novas_web": 111,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Angola_Economia/Nivel_1.json",
+          "questionCount": 53
+        },
+        {
+          "nivel": 2,
+          "file": "Angola_Economia/Nivel_2.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 3,
+          "file": "Angola_Economia/Nivel_3.json",
+          "questionCount": 6
+        }
+      ]
+    },
+    {
+      "id": "AO08",
+      "folder": "Linguas_Nacionais",
+      "name": "Línguas Nacionais",
+      "emoji": "🗣️",
+      "color": "#AB47BC",
+      "levels": 7,
+      "questionCount": 318,
+      "novas_web": 308,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Linguas_Nacionais/Nivel_1.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 2,
+          "file": "Linguas_Nacionais/Nivel_2.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 3,
+          "file": "Linguas_Nacionais/Nivel_3.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 4,
+          "file": "Linguas_Nacionais/Nivel_4.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 5,
+          "file": "Linguas_Nacionais/Nivel_5.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 6,
+          "file": "Linguas_Nacionais/Nivel_6.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 7,
+          "file": "Linguas_Nacionais/Nivel_7.json",
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "id": "AO09",
+      "folder": "Desporto",
+      "name": "Desporto",
+      "emoji": "🏀",
+      "color": "#EF6C00",
+      "levels": 3,
+      "questionCount": 122,
+      "novas_web": 112,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Desporto/Nivel_1.json",
+          "questionCount": 53
+        },
+        {
+          "nivel": 2,
+          "file": "Desporto/Nivel_2.json",
+          "questionCount": 53
+        },
+        {
+          "nivel": 3,
+          "file": "Desporto/Nivel_3.json",
+          "questionCount": 16
+        }
+      ]
+    },
+    {
+      "id": "AO10",
+      "folder": "Musica_e_Arte",
+      "name": "Música e Arte",
+      "emoji": "🎶",
+      "color": "#EC407A",
+      "levels": 2,
+      "questionCount": 118,
+      "novas_web": 108,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Musica_e_Arte/Nivel_1.json",
+          "questionCount": 59
+        },
+        {
+          "nivel": 2,
+          "file": "Musica_e_Arte/Nivel_2.json",
+          "questionCount": 59
+        }
+      ]
+    },
+    {
+      "id": "AO11",
+      "folder": "Africa_e_Mundo",
+      "name": "África e Mundo",
+      "emoji": "🌍",
+      "color": "#E53935",
+      "levels": 6,
+      "questionCount": 308,
+      "novas_web": 168,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Africa_e_Mundo/Nivel_1.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 2,
+          "file": "Africa_e_Mundo/Nivel_2.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 3,
+          "file": "Africa_e_Mundo/Nivel_3.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 4,
+          "file": "Africa_e_Mundo/Nivel_4.json",
+          "questionCount": 54
+        },
+        {
+          "nivel": 5,
+          "file": "Africa_e_Mundo/Nivel_5.json",
+          "questionCount": 54
+        },
+        {
+          "nivel": 6,
+          "file": "Africa_e_Mundo/Nivel_6.json",
+          "questionCount": 35
+        }
+      ]
+    },
+    {
+      "id": "AO12",
+      "folder": "Bandeiras",
+      "name": "Bandeiras",
+      "emoji": "🏳️",
+      "color": "#00897B",
+      "levels": 2,
+      "questionCount": 78,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Bandeiras/Nivel_1.json",
+          "questionCount": 39
+        },
+        {
+          "nivel": 2,
+          "file": "Bandeiras/Nivel_2.json",
+          "questionCount": 39
+        }
+      ]
+    },
+    {
+      "id": "AO13",
+      "folder": "Lingua_Portuguesa",
+      "name": "Língua Portuguesa",
+      "emoji": "📖",
+      "color": "#8E24AA",
+      "levels": 21,
+      "questionCount": 996,
+      "novas_web": 9,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Lingua_Portuguesa/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Lingua_Portuguesa/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Lingua_Portuguesa/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Lingua_Portuguesa/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Lingua_Portuguesa/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Lingua_Portuguesa/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Lingua_Portuguesa/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Lingua_Portuguesa/Nivel_8.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 9,
+          "file": "Lingua_Portuguesa/Nivel_9.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 10,
+          "file": "Lingua_Portuguesa/Nivel_10.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 11,
+          "file": "Lingua_Portuguesa/Nivel_11.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 12,
+          "file": "Lingua_Portuguesa/Nivel_12.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 13,
+          "file": "Lingua_Portuguesa/Nivel_13.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 14,
+          "file": "Lingua_Portuguesa/Nivel_14.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 15,
+          "file": "Lingua_Portuguesa/Nivel_15.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 16,
+          "file": "Lingua_Portuguesa/Nivel_16.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 17,
+          "file": "Lingua_Portuguesa/Nivel_17.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 18,
+          "file": "Lingua_Portuguesa/Nivel_18.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 19,
+          "file": "Lingua_Portuguesa/Nivel_19.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 20,
+          "file": "Lingua_Portuguesa/Nivel_20.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 21,
+          "file": "Lingua_Portuguesa/Nivel_21.json",
+          "questionCount": 8
+        }
+      ]
+    },
+    {
+      "id": "AO14",
+      "folder": "Matematica",
+      "name": "Matemática",
+      "emoji": "➗",
+      "color": "#1E88E5",
+      "levels": 23,
+      "questionCount": 1163,
+      "novas_web": 69,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Matematica/Nivel_1.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 2,
+          "file": "Matematica/Nivel_2.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 3,
+          "file": "Matematica/Nivel_3.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 4,
+          "file": "Matematica/Nivel_4.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 5,
+          "file": "Matematica/Nivel_5.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 6,
+          "file": "Matematica/Nivel_6.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 7,
+          "file": "Matematica/Nivel_7.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 8,
+          "file": "Matematica/Nivel_8.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 9,
+          "file": "Matematica/Nivel_9.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 10,
+          "file": "Matematica/Nivel_10.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 11,
+          "file": "Matematica/Nivel_11.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 12,
+          "file": "Matematica/Nivel_12.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 13,
+          "file": "Matematica/Nivel_13.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 14,
+          "file": "Matematica/Nivel_14.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 15,
+          "file": "Matematica/Nivel_15.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 16,
+          "file": "Matematica/Nivel_16.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 17,
+          "file": "Matematica/Nivel_17.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 18,
+          "file": "Matematica/Nivel_18.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 19,
+          "file": "Matematica/Nivel_19.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 20,
+          "file": "Matematica/Nivel_20.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 21,
+          "file": "Matematica/Nivel_21.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 22,
+          "file": "Matematica/Nivel_22.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 23,
+          "file": "Matematica/Nivel_23.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "AO15",
+      "folder": "Ingles",
+      "name": "Inglês",
+      "emoji": "🇬🇧",
+      "color": "#3949AB",
+      "levels": 25,
+      "questionCount": 1237,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Ingles/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Ingles/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Ingles/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Ingles/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Ingles/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Ingles/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Ingles/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Ingles/Nivel_8.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 9,
+          "file": "Ingles/Nivel_9.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 10,
+          "file": "Ingles/Nivel_10.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 11,
+          "file": "Ingles/Nivel_11.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 12,
+          "file": "Ingles/Nivel_12.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 13,
+          "file": "Ingles/Nivel_13.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 14,
+          "file": "Ingles/Nivel_14.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 15,
+          "file": "Ingles/Nivel_15.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 16,
+          "file": "Ingles/Nivel_16.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 17,
+          "file": "Ingles/Nivel_17.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 18,
+          "file": "Ingles/Nivel_18.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 19,
+          "file": "Ingles/Nivel_19.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 20,
+          "file": "Ingles/Nivel_20.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 21,
+          "file": "Ingles/Nivel_21.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 22,
+          "file": "Ingles/Nivel_22.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 23,
+          "file": "Ingles/Nivel_23.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 24,
+          "file": "Ingles/Nivel_24.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 25,
+          "file": "Ingles/Nivel_25.json",
+          "questionCount": 49
+        }
+      ]
+    },
+    {
+      "id": "AO16",
+      "folder": "Ciencias",
+      "name": "Ciências",
+      "emoji": "🔬",
+      "color": "#43A047",
+      "levels": 10,
+      "questionCount": 481,
+      "novas_web": 2,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Ciencias/Nivel_1.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 2,
+          "file": "Ciencias/Nivel_2.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 3,
+          "file": "Ciencias/Nivel_3.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 4,
+          "file": "Ciencias/Nivel_4.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 5,
+          "file": "Ciencias/Nivel_5.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 6,
+          "file": "Ciencias/Nivel_6.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 7,
+          "file": "Ciencias/Nivel_7.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 8,
+          "file": "Ciencias/Nivel_8.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 9,
+          "file": "Ciencias/Nivel_9.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 10,
+          "file": "Ciencias/Nivel_10.json",
+          "questionCount": 49
+        }
+      ]
+    },
+    {
+      "id": "AO17",
+      "folder": "Biologia",
+      "name": "Biologia",
+      "emoji": "🧬",
+      "color": "#2E7D32",
+      "levels": 15,
+      "questionCount": 739,
+      "novas_web": 1,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Biologia/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Biologia/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Biologia/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Biologia/Nivel_4.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 5,
+          "file": "Biologia/Nivel_5.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 6,
+          "file": "Biologia/Nivel_6.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 7,
+          "file": "Biologia/Nivel_7.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 8,
+          "file": "Biologia/Nivel_8.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 9,
+          "file": "Biologia/Nivel_9.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 10,
+          "file": "Biologia/Nivel_10.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 11,
+          "file": "Biologia/Nivel_11.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 12,
+          "file": "Biologia/Nivel_12.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 13,
+          "file": "Biologia/Nivel_13.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 14,
+          "file": "Biologia/Nivel_14.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 15,
+          "file": "Biologia/Nivel_15.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "AO18",
+      "folder": "Fisica",
+      "name": "Física",
+      "emoji": "⚛️",
+      "color": "#5E35B1",
+      "levels": 11,
+      "questionCount": 569,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Fisica/Nivel_1.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 2,
+          "file": "Fisica/Nivel_2.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 3,
+          "file": "Fisica/Nivel_3.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 4,
+          "file": "Fisica/Nivel_4.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 5,
+          "file": "Fisica/Nivel_5.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 6,
+          "file": "Fisica/Nivel_6.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 7,
+          "file": "Fisica/Nivel_7.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 8,
+          "file": "Fisica/Nivel_8.json",
+          "questionCount": 52
+        },
+        {
+          "nivel": 9,
+          "file": "Fisica/Nivel_9.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 10,
+          "file": "Fisica/Nivel_10.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 11,
+          "file": "Fisica/Nivel_11.json",
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "AO19",
+      "folder": "Quimica",
+      "name": "Química",
+      "emoji": "⚗️",
+      "color": "#00ACC1",
+      "levels": 12,
+      "questionCount": 596,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Quimica/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Quimica/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Quimica/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Quimica/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Quimica/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Quimica/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Quimica/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Quimica/Nivel_8.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 9,
+          "file": "Quimica/Nivel_9.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 10,
+          "file": "Quimica/Nivel_10.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 11,
+          "file": "Quimica/Nivel_11.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 12,
+          "file": "Quimica/Nivel_12.json",
+          "questionCount": 49
+        }
+      ]
+    },
+    {
+      "id": "AO20",
+      "folder": "Geografia",
+      "name": "Geografia",
+      "emoji": "🗺️",
+      "color": "#00897B",
+      "levels": 11,
+      "questionCount": 542,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Geografia/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Geografia/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Geografia/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Geografia/Nivel_4.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 5,
+          "file": "Geografia/Nivel_5.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 6,
+          "file": "Geografia/Nivel_6.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 7,
+          "file": "Geografia/Nivel_7.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 8,
+          "file": "Geografia/Nivel_8.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 9,
+          "file": "Geografia/Nivel_9.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 10,
+          "file": "Geografia/Nivel_10.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 11,
+          "file": "Geografia/Nivel_11.json",
+          "questionCount": 49
+        }
+      ]
+    },
+    {
+      "id": "AO21",
+      "folder": "Historia",
+      "name": "História",
+      "emoji": "🏛️",
+      "color": "#6D4C41",
+      "levels": 9,
+      "questionCount": 440,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Historia/Nivel_1.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 2,
+          "file": "Historia/Nivel_2.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 3,
+          "file": "Historia/Nivel_3.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 4,
+          "file": "Historia/Nivel_4.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 5,
+          "file": "Historia/Nivel_5.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 6,
+          "file": "Historia/Nivel_6.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 7,
+          "file": "Historia/Nivel_7.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 8,
+          "file": "Historia/Nivel_8.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 9,
+          "file": "Historia/Nivel_9.json",
+          "questionCount": 48
+        }
+      ]
+    },
+    {
+      "id": "AO22",
+      "folder": "Ciencias_Sociais",
+      "name": "Ciências Sociais",
+      "emoji": "👥",
+      "color": "#F4511E",
+      "levels": 4,
+      "questionCount": 199,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Ciencias_Sociais/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Ciencias_Sociais/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Ciencias_Sociais/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Ciencias_Sociais/Nivel_4.json",
+          "questionCount": 49
+        }
+      ]
+    },
+    {
+      "id": "AO23",
+      "folder": "Empreendedorismo",
+      "name": "Empreendedorismo",
+      "emoji": "💼",
+      "color": "#FB8C00",
+      "levels": 8,
+      "questionCount": 402,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Empreendedorismo/Nivel_1.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 2,
+          "file": "Empreendedorismo/Nivel_2.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 3,
+          "file": "Empreendedorismo/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Empreendedorismo/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Empreendedorismo/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Empreendedorismo/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Empreendedorismo/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Empreendedorismo/Nivel_8.json",
+          "questionCount": 50
+        }
+      ]
+    },
+    {
+      "id": "AO24",
+      "folder": "Filosofia",
+      "name": "Filosofia",
+      "emoji": "🤔",
+      "color": "#546E7A",
+      "levels": 4,
+      "questionCount": 219,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Filosofia/Nivel_1.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 2,
+          "file": "Filosofia/Nivel_2.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 3,
+          "file": "Filosofia/Nivel_3.json",
+          "questionCount": 55
+        },
+        {
+          "nivel": 4,
+          "file": "Filosofia/Nivel_4.json",
+          "questionCount": 54
+        }
+      ]
+    },
+    {
+      "id": "AO25",
+      "folder": "QI",
+      "name": "QI Avançado",
+      "emoji": "🧠",
+      "color": "#D81B60",
+      "levels": 4,
+      "questionCount": 224,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "QI/Nivel_1.json",
+          "questionCount": 56
+        },
+        {
+          "nivel": 2,
+          "file": "QI/Nivel_2.json",
+          "questionCount": 56
+        },
+        {
+          "nivel": 3,
+          "file": "QI/Nivel_3.json",
+          "questionCount": 56
+        },
+        {
+          "nivel": 4,
+          "file": "QI/Nivel_4.json",
+          "questionCount": 56
+        }
+      ]
+    },
+    {
+      "id": "AO26",
+      "folder": "Adivinhas_e_Raciocinio",
+      "name": "Adivinhas e Raciocínio",
+      "emoji": "🧩",
+      "color": "#C0CA33",
+      "levels": 4,
+      "questionCount": 193,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Adivinhas_e_Raciocinio/Nivel_1.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 2,
+          "file": "Adivinhas_e_Raciocinio/Nivel_2.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 3,
+          "file": "Adivinhas_e_Raciocinio/Nivel_3.json",
+          "questionCount": 48
+        },
+        {
+          "nivel": 4,
+          "file": "Adivinhas_e_Raciocinio/Nivel_4.json",
+          "questionCount": 48
+        }
+      ]
+    },
+    {
+      "id": "AO27",
+      "folder": "Cultura_Geral",
+      "name": "Cultura Geral",
+      "emoji": "🌐",
+      "color": "#039BE5",
+      "levels": 25,
+      "questionCount": 1225,
+      "novas_web": 33,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Cultura_Geral/Nivel_1.json",
+          "questionCount": 51
+        },
+        {
+          "nivel": 2,
+          "file": "Cultura_Geral/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Cultura_Geral/Nivel_3.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 4,
+          "file": "Cultura_Geral/Nivel_4.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 5,
+          "file": "Cultura_Geral/Nivel_5.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 6,
+          "file": "Cultura_Geral/Nivel_6.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 7,
+          "file": "Cultura_Geral/Nivel_7.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 8,
+          "file": "Cultura_Geral/Nivel_8.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 9,
+          "file": "Cultura_Geral/Nivel_9.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 10,
+          "file": "Cultura_Geral/Nivel_10.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 11,
+          "file": "Cultura_Geral/Nivel_11.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 12,
+          "file": "Cultura_Geral/Nivel_12.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 13,
+          "file": "Cultura_Geral/Nivel_13.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 14,
+          "file": "Cultura_Geral/Nivel_14.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 15,
+          "file": "Cultura_Geral/Nivel_15.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 16,
+          "file": "Cultura_Geral/Nivel_16.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 17,
+          "file": "Cultura_Geral/Nivel_17.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 18,
+          "file": "Cultura_Geral/Nivel_18.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 19,
+          "file": "Cultura_Geral/Nivel_19.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 20,
+          "file": "Cultura_Geral/Nivel_20.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 21,
+          "file": "Cultura_Geral/Nivel_21.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 22,
+          "file": "Cultura_Geral/Nivel_22.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 23,
+          "file": "Cultura_Geral/Nivel_23.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 24,
+          "file": "Cultura_Geral/Nivel_24.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 25,
+          "file": "Cultura_Geral/Nivel_25.json",
+          "questionCount": 24
+        }
+      ]
+    },
+    {
+      "id": "AO28",
+      "folder": "Biblia_e_Financas",
+      "name": "Bíblia e Finanças",
+      "emoji": "📜",
+      "color": "#7CB342",
+      "levels": 4,
+      "questionCount": 198,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Biblia_e_Financas/Nivel_1.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 2,
+          "file": "Biblia_e_Financas/Nivel_2.json",
+          "questionCount": 50
+        },
+        {
+          "nivel": 3,
+          "file": "Biblia_e_Financas/Nivel_3.json",
+          "questionCount": 49
+        },
+        {
+          "nivel": 4,
+          "file": "Biblia_e_Financas/Nivel_4.json",
+          "questionCount": 49
+        }
+      ]
+    }
+  ]
+}

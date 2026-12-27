@@ -1,0 +1,151 @@
+{
+  "pais": "Cabo Verde",
+  "versao": "1.0.0",
+  "gerado": "2026-12-26",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn, IMG_IDn opcional)",
+  "totalQuestions": 276,
+  "totalLevels": 9,
+  "categories": [
+    {
+      "id": "CV01",
+      "folder": "CaboVerde_Geografia",
+      "name": "Geografia de Cabo Verde",
+      "emoji": "🏝️",
+      "color": "#2E7D32",
+      "levels": 2,
+      "questionCount": 77,
+      "novas_web": 14,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Geografia/Nivel_1.json",
+          "questionCount": 39
+        },
+        {
+          "nivel": 2,
+          "file": "CaboVerde_Geografia/Nivel_2.json",
+          "questionCount": 38
+        }
+      ]
+    },
+    {
+      "id": "CV02",
+      "folder": "CaboVerde_Historia",
+      "name": "História de Cabo Verde",
+      "emoji": "📜",
+      "color": "#8D6E63",
+      "levels": 1,
+      "questionCount": 51,
+      "novas_web": 5,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Historia/Nivel_1.json",
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "CV03",
+      "folder": "CaboVerde_Musica_e_Cultura",
+      "name": "Cabo Verde: Música e Cultura",
+      "emoji": "🎶",
+      "color": "#1565C0",
+      "levels": 1,
+      "questionCount": 47,
+      "novas_web": 7,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Musica_e_Cultura/Nivel_1.json",
+          "questionCount": 47
+        }
+      ]
+    },
+    {
+      "id": "CV04",
+      "folder": "CaboVerde_Literatura",
+      "name": "Literatura de Cabo Verde",
+      "emoji": "📚",
+      "color": "#6A1B9A",
+      "levels": 1,
+      "questionCount": 26,
+      "novas_web": 9,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Literatura/Nivel_1.json",
+          "questionCount": 26
+        }
+      ]
+    },
+    {
+      "id": "CV05",
+      "folder": "CaboVerde_Gastronomia",
+      "name": "Gastronomia de Cabo Verde",
+      "emoji": "🍲",
+      "color": "#EF6C00",
+      "levels": 1,
+      "questionCount": 20,
+      "novas_web": 1,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Gastronomia/Nivel_1.json",
+          "questionCount": 20
+        }
+      ]
+    },
+    {
+      "id": "CV06",
+      "folder": "CaboVerde_Fauna_e_Flora",
+      "name": "Fauna e Flora de Cabo Verde",
+      "emoji": "🐢",
+      "color": "#00897B",
+      "levels": 1,
+      "questionCount": 15,
+      "novas_web": 0,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Fauna_e_Flora/Nivel_1.json",
+          "questionCount": 15
+        }
+      ]
+    },
+    {
+      "id": "CV07",
+      "folder": "Lingua_e_Simbolos",
+      "name": "Língua e Símbolos de Cabo Verde",
+      "emoji": "🇨🇻",
+      "color": "#003893",
+      "levels": 1,
+      "questionCount": 15,
+      "novas_web": 12,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Lingua_e_Simbolos/Nivel_1.json",
+          "questionCount": 15
+        }
+      ]
+    },
+    {
+      "id": "CV08",
+      "folder": "CaboVerde_Economia_Sociedade_e_Desporto",
+      "name": "Cabo Verde: Economia, Sociedade e Desporto",
+      "emoji": "⚽",
+      "color": "#C62828",
+      "levels": 1,
+      "questionCount": 25,
+      "novas_web": 16,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "CaboVerde_Economia_Sociedade_e_Desporto/Nivel_1.json",
+          "questionCount": 25
+        }
+      ]
+    }
+  ]
+}

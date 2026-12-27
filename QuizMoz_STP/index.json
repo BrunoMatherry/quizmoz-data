@@ -1,0 +1,146 @@
+{
+  "pais": "São Tomé e Príncipe",
+  "versao": "1.0.0",
+  "gerado": "2026-12-26",
+  "schema": "QuizMoz c2dictionary (Q_IDn, A0..A3_IDn, S_IDn, txtS_IDn, IMG_IDn opcional)",
+  "totalQuestions": 235,
+  "totalLevels": 8,
+  "categories": [
+    {
+      "id": "ST01",
+      "folder": "STP_Geografia",
+      "name": "Geografia de São Tomé e Príncipe",
+      "emoji": "🏝️",
+      "color": "#2E7D32",
+      "levels": 1,
+      "questionCount": 51,
+      "novas_web": 30,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Geografia/Nivel_1.json",
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "ST02",
+      "folder": "STP_Historia",
+      "name": "História de São Tomé e Príncipe",
+      "emoji": "📜",
+      "color": "#8D6E63",
+      "levels": 1,
+      "questionCount": 37,
+      "novas_web": 18,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Historia/Nivel_1.json",
+          "questionCount": 37
+        }
+      ]
+    },
+    {
+      "id": "ST03",
+      "folder": "STP_Musica_e_Cultura",
+      "name": "São Tomé e Príncipe: Música e Cultura",
+      "emoji": "🎶",
+      "color": "#1565C0",
+      "levels": 1,
+      "questionCount": 43,
+      "novas_web": 29,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Musica_e_Cultura/Nivel_1.json",
+          "questionCount": 43
+        }
+      ]
+    },
+    {
+      "id": "ST04",
+      "folder": "STP_Literatura",
+      "name": "Literatura de São Tomé e Príncipe",
+      "emoji": "📚",
+      "color": "#6A1B9A",
+      "levels": 1,
+      "questionCount": 19,
+      "novas_web": 15,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Literatura/Nivel_1.json",
+          "questionCount": 19
+        }
+      ]
+    },
+    {
+      "id": "ST05",
+      "folder": "STP_Gastronomia",
+      "name": "Gastronomia de São Tomé e Príncipe",
+      "emoji": "🍲",
+      "color": "#EF6C00",
+      "levels": 1,
+      "questionCount": 22,
+      "novas_web": 19,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Gastronomia/Nivel_1.json",
+          "questionCount": 22
+        }
+      ]
+    },
+    {
+      "id": "ST06",
+      "folder": "STP_Fauna_e_Flora",
+      "name": "Fauna e Flora de São Tomé e Príncipe",
+      "emoji": "🐢",
+      "color": "#00897B",
+      "levels": 1,
+      "questionCount": 17,
+      "novas_web": 12,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Fauna_e_Flora/Nivel_1.json",
+          "questionCount": 17
+        }
+      ]
+    },
+    {
+      "id": "ST07",
+      "folder": "Lingua_e_Simbolos",
+      "name": "Língua e Símbolos de São Tomé e Príncipe",
+      "emoji": "🇨🇻",
+      "color": "#003893",
+      "levels": 1,
+      "questionCount": 26,
+      "novas_web": 19,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "Lingua_e_Simbolos/Nivel_1.json",
+          "questionCount": 26
+        }
+      ]
+    },
+    {
+      "id": "ST08",
+      "folder": "STP_Economia_Sociedade_e_Desporto",
+      "name": "São Tomé e Príncipe: Economia, Sociedade e Desporto",
+      "emoji": "⚽",
+      "color": "#C62828",
+      "levels": 1,
+      "questionCount": 20,
+      "novas_web": 12,
+      "files": [
+        {
+          "nivel": 1,
+          "file": "STP_Economia_Sociedade_e_Desporto/Nivel_1.json",
+          "questionCount": 20
+        }
+      ]
+    }
+  ]
+}
